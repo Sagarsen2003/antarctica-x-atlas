@@ -6,6 +6,9 @@
 
 Built with a **Polar Telemetry Liquid Glass UI**, dynamic **WebGL Aurora Borealis** background, **Dark / Light Mode** shader transition, real-time **Open-Meteo** Antarctic weather feeds, and buttery **Lenis** smooth scrolling.
 
+### [Live Demo — Launch ANTARCTICA X ATLAS](https://sagarsen2003.github.io/antarctica-x-atlas/)
+
+[![Live Site](https://img.shields.io/badge/LIVE_DEMO-antarctica--x--atlas-10B981?style=for-the-badge&logo=githubpages&logoColor=white)](https://sagarsen2003.github.io/antarctica-x-atlas/)
 [![Next.js](https://img.shields.io/badge/Next.js-16.4.6-060B14?style=for-the-badge&logo=nextdotjs&logoColor=38BDF8)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19.3.0-060B14?style=for-the-badge&logo=react&logoColor=38BDF8)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-060B14?style=for-the-badge&logo=typescript&logoColor=38BDF8)](https://www.typescriptlang.org/)
@@ -20,6 +23,7 @@ Developed by **[Sagar Sengupta](https://github.com/Sagarsen2003)**
 
 ## Live Working Demo
 
+> **Live Website:** https://sagarsen2003.github.io/antarctica-x-atlas/  
 > Interactive walkthrough showcasing the 3D Polar Globe (`lat: -82°S`), 2D South Polar Stereographic Map toggle, Slide-Over Expedition Dossier with live Open-Meteo telemetry, Dark Polar Night ↔ Light Glacial Daylight Liquid Glass theme switch, Research Stations Explorer, Season Timeline, and Extreme Cold-Weather (ECW) Layering System.
 
 <div align="center">
