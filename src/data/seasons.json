@@ -1,0 +1,330 @@
+[
+  {
+    "id": "nov",
+    "month": "November",
+    "shortMonth": "NOV",
+    "phaseTitle": "Early Austral Spring — Pristine Pack Ice & Courtship",
+    "peninsulaTempC": [
+      -5,
+      1
+    ],
+    "interiorTempC": [
+      -42,
+      -25
+    ],
+    "daylightHours": 18.5,
+    "seaIceCoveragePct": 82,
+    "accessibilityScore": 64,
+    "accessibilityLabel": "Restricted Channels · Heavy Fast Ice",
+    "expeditionSummary": "The continent awakens from winter. Virgin snow blankets coastlines, towering tabular icebergs break free, and Adélie, gentoo, and chinstrap penguins engage in dramatic pebble-stealing courtship rituals.",
+    "wildlifeHighlights": [
+      {
+        "title": "Penguin Nest Building & Courtship",
+        "detail": "Colonies arrive en masse along snow-covered beaches; males fiercely guard prime stone nests.",
+        "species": [
+          "Adélie Penguin",
+          "Gentoo Penguin",
+          "Chinstrap Penguin"
+        ]
+      },
+      {
+        "title": "Elephant Seal Bull Battles",
+        "detail": "Massive southern elephant seal beachmasters hold harems on South Georgia & Sub-Antarctic shores.",
+        "species": [
+          "Southern Elephant Seal",
+          "Weddell Seal"
+        ]
+      },
+      {
+        "title": "Emperor Penguin Rookeries",
+        "detail": "Rare early-season icebreaker & fly-in charters reach Snow Hill Island Emperor chicks before sea ice breaks up.",
+        "species": [
+          "Emperor Penguin"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "name": "Ushuaia Expedition Crossing (Drake Passage)",
+        "origin": "Ushuaia, Argentina",
+        "transitTime": "48 hrs sea transit",
+        "swellRisk": "High",
+        "notes": "Requires ice-strengthened hull; Lemaire Channel and southern bays often remain ice-locked.",
+        "recommended": true
+      },
+      {
+        "name": "Punta Arenas Air-Cruise",
+        "origin": "Punta Arenas, Chile → King George Island",
+        "transitTime": "2 hr flight",
+        "swellRisk": "Low",
+        "notes": "Weather delays at Frei runway can occur due to spring katabatic fog; maximizes shore time.",
+        "recommended": false
+      }
+    ],
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Adelie_Penguin%2C_Dumont_Durville%2C_Antarctica_imported_from_iNaturalist_photo_2912294.jpg/1280px-Adelie_Penguin%2C_Dumont_Durville%2C_Antarctica_imported_from_iNaturalist_photo_2912294.jpg",
+    "imageCaption": "Adelie Penguin, Dumont Durville, Antarctica imported from iNaturalist photo 2912294 — Wikimedia Commons"
+  },
+  {
+    "id": "dec",
+    "month": "December",
+    "shortMonth": "DEC",
+    "phaseTitle": "Solstice Peak — Midnight Sun & First Hatchlings",
+    "peninsulaTempC": [
+      -2,
+      3
+    ],
+    "interiorTempC": [
+      -31,
+      -20
+    ],
+    "daylightHours": 22.8,
+    "seaIceCoveragePct": 58,
+    "accessibilityScore": 84,
+    "accessibilityLabel": "High Mobility · Major Bays Opening",
+    "expeditionSummary": "Continuous 24-hour sunlight bathes the polar plateau while coastal fast ice rapidly fractures. First fluffy penguin chicks emerge under midnight twilight skies, and scientific field seasons hit full stride.",
+    "wildlifeHighlights": [
+      {
+        "title": "First Penguin Chicks Hatching",
+        "detail": "Parents take shifts incubating eggs and guarding tiny grey chicks from predatory brown skuas.",
+        "species": [
+          "Gentoo Penguin",
+          "Chinstrap Penguin",
+          "Brown Skua"
+        ]
+      },
+      {
+        "title": "Leopard & Crabeater Seals on Ice Floes",
+        "detail": "Breakup of sea ice creates prime haul-out platforms for lounging seals along Gerlache Strait.",
+        "species": [
+          "Leopard Seal",
+          "Crabeater Seal"
+        ]
+      },
+      {
+        "title": "Early Baleen Whales Arrive",
+        "detail": "Minke and early humpback whales begin entering krill-rich Peninsula channels.",
+        "species": [
+          "Antarctic Minke Whale",
+          "Humpback Whale"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "name": "Ushuaia Expedition Crossing (Drake Passage)",
+        "origin": "Ushuaia, Argentina",
+        "transitTime": "44–48 hrs sea transit",
+        "swellRisk": "High",
+        "notes": "Classic Antarctica + Falklands / South Georgia loop opens in full swing.",
+        "recommended": true
+      },
+      {
+        "name": "Punta Arenas Air-Cruise",
+        "origin": "Punta Arenas, Chile → King George Island",
+        "transitTime": "2 hr flight",
+        "swellRisk": "Low",
+        "notes": "Ideal for tight 7-day Peninsula itineraries avoiding open-ocean swell.",
+        "recommended": true
+      }
+    ],
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Gentoo_Penguin_with_chick_at_Jougla_Point%2C_Antarctica_%286063648570%29.jpg/1280px-Gentoo_Penguin_with_chick_at_Jougla_Point%2C_Antarctica_%286063648570%29.jpg",
+    "imageCaption": "Gentoo Penguin with chick at Jougla Point, Antarctica (6063648570) — Wikimedia Commons"
+  },
+  {
+    "id": "jan",
+    "month": "January",
+    "shortMonth": "JAN",
+    "phaseTitle": "Height of Austral Summer — Maximum Continental Access",
+    "peninsulaTempC": [
+      -1,
+      5
+    ],
+    "interiorTempC": [
+      -28,
+      -18
+    ],
+    "daylightHours": 21.5,
+    "seaIceCoveragePct": 34,
+    "accessibilityScore": 98,
+    "accessibilityLabel": "Peak Access · Polar Circle & Ross Sea Open",
+    "expeditionSummary": "Antarctica's warmest and most accessible month. Sea ice reaches minimum retreat, opening southern passages beyond the Antarctic Circle (66°33'S) and enabling deep Ross Sea voyages to McMurdo and Scott's Hut.",
+    "wildlifeHighlights": [
+      {
+        "title": "Raucous Chick Feeding Frenzies",
+        "detail": "Crèche-aged penguin chicks chase adults across pink krill-stained guano highways.",
+        "species": [
+          "Adélie Penguin",
+          "Gentoo Penguin",
+          "Antarctic Tern"
+        ]
+      },
+      {
+        "title": "Humpback & Orca Hunting Pods",
+        "detail": "Type A and Type B orcas patrol pack-ice edges while humpbacks bubble-net feed in bays.",
+        "species": [
+          "Humpback Whale",
+          "Orca (Killer Whale)"
+        ]
+      },
+      {
+        "title": "Fur Seal Pups on Sub-Antarctic Beaches",
+        "detail": "Antarctic fur seals crowd rocky beaches along South Shetland and Elephant Islands.",
+        "species": [
+          "Antarctic Fur Seal"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "name": "Ushuaia Deep-South & Circle Voyages",
+        "origin": "Ushuaia, Argentina (or Bluff/Hobart for Ross Sea)",
+        "transitTime": "42–48 hrs sea transit",
+        "swellRisk": "Moderate",
+        "notes": "Only window when Lemaire Channel, Marguerite Bay, and Ross Ice Shelf are reliably navigable.",
+        "recommended": true
+      },
+      {
+        "name": "Punta Arenas Air-Cruise",
+        "origin": "Punta Arenas, Chile → King George Island",
+        "transitTime": "2 hr flight",
+        "swellRisk": "Low",
+        "notes": "Highest seasonal flight completion rate; direct Zodiac boarding in Maxwell Bay.",
+        "recommended": true
+      }
+    ],
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Antarctica_%288381226547%29.jpg/1280px-Antarctica_%288381226547%29.jpg",
+    "imageCaption": "Antarctica (8381226547) — Wikimedia Commons"
+  },
+  {
+    "id": "feb",
+    "month": "February",
+    "shortMonth": "FEB",
+    "phaseTitle": "Late Summer Harvest — Peak Whale Migration & Molting",
+    "peninsulaTempC": [
+      -3,
+      3
+    ],
+    "interiorTempC": [
+      -40,
+      -26
+    ],
+    "daylightHours": 16.5,
+    "seaIceCoveragePct": 24,
+    "accessibilityScore": 94,
+    "accessibilityLabel": "Open Waters · Minimum Annual Sea Ice",
+    "expeditionSummary": "Sea ice hits its annual minimum, clearing narrow fjords like Wilhelmina Bay ('Whale-mina Bay'). Sunset colors return to the sky as hundreds of whales gorge on krill swarms before autumn migration.",
+    "wildlifeHighlights": [
+      {
+        "title": "Peak Humpback, Fin & Blue Whales",
+        "detail": "Highest whale density of the year—frequent breaching, fluke dives, and curious spy-hopping around Zodiacs.",
+        "species": [
+          "Humpback Whale",
+          "Fin Whale",
+          "Sei Whale"
+        ]
+      },
+      {
+        "title": "Penguin Fledging & Scruffy Molt",
+        "detail": "Young penguins shed down feathers and take their very first ocean plunges amid watchful leopard seals.",
+        "species": [
+          "Chinstrap Penguin",
+          "Leopard Seal"
+        ]
+      },
+      {
+        "title": "Wandering Albatross Fledging",
+        "detail": "Spectacular pelagic birding across the Convergence as sunset light deepens photographically.",
+        "species": [
+          "Wandering Albatross",
+          "Cape Petrel"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "name": "Ushuaia Whale & Circle Expeditions",
+        "origin": "Ushuaia, Argentina",
+        "transitTime": "48 hrs sea transit",
+        "swellRisk": "Moderate",
+        "notes": "Minimum sea-ice extent permits deep southward sailing toward Marguerite Bay and Crystal Sound.",
+        "recommended": true
+      },
+      {
+        "name": "Punta Arenas Air-Cruise",
+        "origin": "Punta Arenas, Chile → King George Island",
+        "transitTime": "2 hr flight",
+        "swellRisk": "Low",
+        "notes": "Fast track straight into peak whale-feeding channels around Gerlache Strait.",
+        "recommended": true
+      }
+    ],
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Humpback_showing_his_tail.jpg",
+    "imageCaption": "Humpback showing his tail — Wikimedia Commons"
+  },
+  {
+    "id": "mar",
+    "month": "March",
+    "shortMonth": "MAR",
+    "phaseTitle": "Early Austral Autumn — Crimson Sunsets & Aurora Return",
+    "peninsulaTempC": [
+      -7,
+      0
+    ],
+    "interiorTempC": [
+      -55,
+      -36
+    ],
+    "daylightHours": 12.2,
+    "seaIceCoveragePct": 41,
+    "accessibilityScore": 72,
+    "accessibilityLabel": "Refreezing Pancake Ice · Storm Fronts Increasing",
+    "expeditionSummary": "The final expedition window before winter lockdown. Crisp sub-zero air sparks dramatic alpenglow sunsets, fresh pancake ice glazes dark water, and true astronomical darkness returns at night.",
+    "wildlifeHighlights": [
+      {
+        "title": "Final Whale Feeding Push",
+        "detail": "Dense pods of humpback and minke whales remain in open Peninsula bays, often swimming near ships at dusk.",
+        "species": [
+          "Humpback Whale",
+          "Orca",
+          "Antarctic Minke Whale"
+        ]
+      },
+      {
+        "title": "Snow Petrels & Returning Pack Ice",
+        "detail": "Ghost-white snow petrels trace newly forming frazil and pancake sea ice patterns.",
+        "species": [
+          "Snow Petrel",
+          "Antarctic Petrel"
+        ]
+      },
+      {
+        "title": "Last Penguins Departing Colonies",
+        "detail": "Adult penguins finish post-breeding molt and head offshore for the dark polar winter.",
+        "species": [
+          "Gentoo Penguin",
+          "Adélie Penguin"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "name": "Ushuaia Late-Season Photography Voyages",
+        "origin": "Ushuaia, Argentina",
+        "transitTime": "48–54 hrs sea transit",
+        "swellRisk": "Extreme",
+        "notes": "Autumn low-pressure systems strengthen over Drake Passage; dramatic skies and rare aurora australis.",
+        "recommended": true
+      },
+      {
+        "name": "Punta Arenas Late Air-Cruise",
+        "origin": "Punta Arenas, Chile → King George Island",
+        "transitTime": "2 hr flight (weather-sensitive)",
+        "swellRisk": "Low",
+        "notes": "Final fly-cruise departures wrap up early March before winter station isolation begins.",
+        "recommended": false
+      }
+    ],
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Antarctic-light_065_hg.jpg/1280px-Antarctic-light_065_hg.jpg",
+    "imageCaption": "Antarctic-light 065 hg — Wikimedia Commons"
+  }
+]

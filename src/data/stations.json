@@ -1,0 +1,1328 @@
+[
+  {
+    "id": "maitri",
+    "name": "Maitri Station",
+    "country": "India",
+    "countryCode": "IN",
+    "flag": "🇮🇳",
+    "operator": "National Centre for Polar and Ocean Research (NCPOR)",
+    "region": "Schirmacher Oasis, Queen Maud Land",
+    "lat": -70.7667,
+    "lng": 11.7333,
+    "elevationM": 130,
+    "establishedYear": 1989,
+    "status": "Year-Round",
+    "summerPop": 65,
+    "winterPop": 25,
+    "researchFocus": [
+      "Climate & Glaciology",
+      "Geology"
+    ],
+    "primaryFields": [
+      "Glaciology",
+      "Geomagnetic Telemetry",
+      "Atmospheric Science",
+      "Cold-Region Biology"
+    ],
+    "logistics": "Icebreaker Vessel · Ilyushin IL-76 / Basler Aircraft · Tracked Snow Convoy — Resupplied annually by chartered polar ice-class ships unloading at the Nivlisen Ice Shelf and via DROMLAN airlift through Novolazarevskaya.",
+    "resupplyLogistics": {
+      "methods": [
+        "Icebreaker Vessel",
+        "Ilyushin IL-76 / Basler Aircraft",
+        "Tracked Snow Convoy"
+      ],
+      "nearestAirfieldOrPort": "Novolazarevskaya Ice Runway (10 km) / Crown Bay Shelf",
+      "summary": "Resupplied annually by chartered polar ice-class ships unloading at the Nivlisen Ice Shelf and via DROMLAN airlift through Novolazarevskaya."
+    },
+    "description": "India's second permanent Antarctic research base, built on rocky ice-free terrain in the Schirmacher Oasis overlooking freshwater Lake Priyadarshini.",
+    "notableFact": "Served as India's primary geomagnetic and ozone monitoring hub for over three decades; slated for replacement by Maitri-II.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/An_aerial_view_of_the_Indian_Station_Maitri%2C_Antarctica_on_February_2%2C_2005.jpg",
+    "imageCaption": "Maitri (research station) — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": -1,
+      "julAvgC": -19,
+      "avgWindKmh": 34
+    }
+  },
+  {
+    "id": "bharati",
+    "name": "Bharati Station",
+    "country": "India",
+    "countryCode": "IN",
+    "flag": "🇮🇳",
+    "operator": "National Centre for Polar and Ocean Research (NCPOR)",
+    "region": "Larsemann Hills, Prydz Bay",
+    "lat": -69.4069,
+    "lng": 76.1872,
+    "elevationM": 35,
+    "establishedYear": 2012,
+    "status": "Year-Round",
+    "summerPop": 72,
+    "winterPop": 47,
+    "researchFocus": [
+      "Marine Biology",
+      "Geology",
+      "Climate & Glaciology"
+    ],
+    "primaryFields": [
+      "Continental Breakup Tectonics",
+      "Oceanography",
+      "Satellite Ground Station",
+      "Cryospheric Monitoring"
+    ],
+    "logistics": "Polar Supply Icebreaker · Kamov / Bell Helicopters · Snowcat Barge — Modular 134-shipping-container aerodynamic frame engineered to withstand 300 km/h katabatic gusts; resupplied via annual ship-to-shore helicopter lifts.",
+    "resupplyLogistics": {
+      "methods": [
+        "Polar Supply Icebreaker",
+        "Kamov / Bell Helicopters",
+        "Snowcat Barge"
+      ],
+      "nearestAirfieldOrPort": "Prydz Bay Fast-Ice Anchorage / Davis Skiway",
+      "summary": "Modular 134-shipping-container aerodynamic frame engineered to withstand 300 km/h katabatic gusts; resupplied via annual ship-to-shore helicopter lifts."
+    },
+    "description": "India's futuristic third Antarctic research station perched on a rocky promontory between Quilty Bay and Thala Fjord in East Antarctica.",
+    "notableFact": "Hosts an ISRO High-Latitude Satellite Ground Station downloading Earth observation telemetry from polar-orbiting spacecraft.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Bharati_permanent_Antarctic_research_station.jpg",
+    "imageCaption": "Bharati (research station) — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": 0,
+      "julAvgC": -18,
+      "avgWindKmh": 31
+    }
+  },
+  {
+    "id": "showa",
+    "name": "Showa Station",
+    "country": "Japan",
+    "countryCode": "JP",
+    "flag": "🇯🇵",
+    "operator": "National Institute of Polar Research (NIPR)",
+    "region": "East Ongul Island, Lützow-Holm Bay",
+    "lat": -69.0044,
+    "lng": 39.5819,
+    "elevationM": 29,
+    "establishedYear": 1957,
+    "status": "Year-Round",
+    "summerPop": 110,
+    "winterPop": 40,
+    "researchFocus": [
+      "Astronomy",
+      "Climate & Glaciology"
+    ],
+    "primaryFields": [
+      "Aurora & Ionosphere Physics",
+      "PANSY MST Atmospheric Radar",
+      "Glaciology",
+      "Meteorite Recovery"
+    ],
+    "logistics": "Icebreaker Shirase (AGB-5003) · CH-101 Heavy Helicopters · Sea-Ice Sled Traverse — Annually broken out of heavy multi-year fast ice by JMSDF icebreaker Shirase, transferring fuel via floating hoses and cargo by helicopter.",
+    "resupplyLogistics": {
+      "methods": [
+        "Icebreaker Shirase (AGB-5003)",
+        "CH-101 Heavy Helicopters",
+        "Sea-Ice Sled Traverse"
+      ],
+      "nearestAirfieldOrPort": "Lützow-Holm Bay Icebreaker Mooring",
+      "summary": "Annually broken out of heavy multi-year fast ice by JMSDF icebreaker Shirase, transferring fuel via floating hoses and cargo by helicopter."
+    },
+    "description": "Japan's flagship Antarctic research complex spanning more than 60 buildings on East Ongul Island, famous for upper-atmosphere and auroral science.",
+    "notableFact": "Operates the PANSY radar array—the largest atmospheric radar system in the Antarctic continent.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Showa_station_aerial_photography.jpg",
+    "imageCaption": "Syowa Station (Antarctica) — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": -1,
+      "julAvgC": -18,
+      "avgWindKmh": 29
+    }
+  },
+  {
+    "id": "dome-fuji",
+    "name": "Dome Fuji Station",
+    "country": "Japan",
+    "countryCode": "JP",
+    "flag": "🇯🇵",
+    "operator": "National Institute of Polar Research (NIPR)",
+    "region": "Valkyrie Dome, Dronning Maud Land",
+    "lat": -77.3167,
+    "lng": 39.7,
+    "elevationM": 3810,
+    "establishedYear": 1995,
+    "status": "Summer-Only",
+    "summerPop": 20,
+    "winterPop": 0,
+    "researchFocus": [
+      "Climate & Glaciology",
+      "Astronomy"
+    ],
+    "primaryFields": [
+      "Deep Ice-Core Paleoclimatology",
+      "Infrared Submillimeter Astronomy",
+      "Ice Sheet Dynamics"
+    ],
+    "logistics": "Overland PistenBully Traverse (1,000 km from Showa) — Reached exclusively by grueling 3-week oversnow tractor traverses hauling sledges up 3,810 meters onto the East Antarctic Plateau.",
+    "resupplyLogistics": {
+      "methods": [
+        "Overland PistenBully Traverse (1,000 km from Showa)"
+      ],
+      "nearestAirfieldOrPort": "Showa Station Coastal Staging Point",
+      "summary": "Reached exclusively by grueling 3-week oversnow tractor traverses hauling sledges up 3,810 meters onto the East Antarctic Plateau."
+    },
+    "description": "High-altitude inland ice-coring observatory perched atop the second highest dome of the East Antarctic Ice Sheet.",
+    "notableFact": "Drilled a 3,035-meter ice core preserving 720,000 years of atmospheric greenhouse gas history.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/AntarcticaDomeCSnow.jpg",
+    "imageCaption": "High East Antarctic Polar Plateau Snowfield (Dome Fuji Ice Sheet Analog) — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": -31,
+      "julAvgC": -68,
+      "avgWindKmh": 18
+    }
+  },
+  {
+    "id": "mcmurdo",
+    "name": "McMurdo Station",
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸",
+    "operator": "United States Antarctic Program (NSF)",
+    "region": "Hut Point Peninsula, Ross Island",
+    "lat": -77.8419,
+    "lng": 166.6863,
+    "elevationM": 10,
+    "establishedYear": 1955,
+    "status": "Year-Round",
+    "summerPop": 1200,
+    "winterPop": 200,
+    "researchFocus": [
+      "Marine Biology",
+      "Geology",
+      "Climate & Glaciology"
+    ],
+    "primaryFields": [
+      "Ross Sea Marine Ecology",
+      "Long-Duration Stratospheric Balloons",
+      "Volcanology",
+      "Logistics Hub"
+    ],
+    "logistics": "USCG Polar Star Icebreaker · C-17 Globemaster III · LC-130 Hercules · Cargo Tanker — Antarctica's largest logistics hub featuring a sea-ice pier, compacted snow runway for heavy wheeled jets, and South Pole traverse staging.",
+    "resupplyLogistics": {
+      "methods": [
+        "USCG Polar Star Icebreaker",
+        "C-17 Globemaster III",
+        "LC-130 Hercules",
+        "Cargo Tanker"
+      ],
+      "nearestAirfieldOrPort": "Phoenix Airfield & Williams Field / Winter Quarters Bay Ice Pier",
+      "summary": "Antarctica's largest logistics hub featuring a sea-ice pier, compacted snow runway for heavy wheeled jets, and South Pole traverse staging."
+    },
+    "description": "Antarctica's largest scientific city—complete with port facilities, firehouse, desalination plant, and three airfields supporting deep-field camps.",
+    "notableFact": "Launches NASA Long-Duration Balloon payloads to 38 km altitude to study cosmic rays and dark matter.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/McMurdo_Station_From_The_Top_Of_Observation_Hill.jpg/1280px-McMurdo_Station_From_The_Top_Of_Observation_Hill.jpg",
+    "imageCaption": "McMurdo Station — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": -3,
+      "julAvgC": -26,
+      "avgWindKmh": 25
+    }
+  },
+  {
+    "id": "amundsen-scott",
+    "name": "Amundsen-Scott South Pole",
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸",
+    "operator": "United States Antarctic Program (NSF)",
+    "region": "Geographic South Pole, Polar Plateau",
+    "lat": -89.9975,
+    "lng": 0,
+    "elevationM": 2835,
+    "establishedYear": 1956,
+    "status": "Year-Round",
+    "summerPop": 150,
+    "winterPop": 45,
+    "researchFocus": [
+      "Astronomy",
+      "Climate & Glaciology"
+    ],
+    "primaryFields": [
+      "IceCube Neutrino Observatory",
+      "South Pole Telescope (CMB)",
+      "Clean Air Atmospheric Sector"
+    ],
+    "logistics": "LC-130 Ski-Equipped Hercules · South Pole Overland Traverse (SPoT) — Elevated on hydraulic stilts above a 2,850 m moving ice sheet; cargo arrives via ski-equipped LC-130s and 40-day overland fuel convoys.",
+    "resupplyLogistics": {
+      "methods": [
+        "LC-130 Ski-Equipped Hercules",
+        "South Pole Overland Traverse (SPoT)"
+      ],
+      "nearestAirfieldOrPort": "Jack F. Paulus Skiway (1,600 km from McMurdo)",
+      "summary": "Elevated on hydraulic stilts above a 2,850 m moving ice sheet; cargo arrives via ski-equipped LC-130s and 40-day overland fuel convoys."
+    },
+    "description": "The iconic elevated research station standing at Earth's geographic axis, experiencing one sunrise and one sunset each year.",
+    "notableFact": "Home to the 1-cubic-kilometer IceCube Neutrino Observatory buried 2,450 meters deep inside crystal-clear glacial ice.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Amundsen%E2%80%93Scott_South_Pole_Station_01.jpg/1280px-Amundsen%E2%80%93Scott_South_Pole_Station_01.jpg",
+    "imageCaption": "Amundsen–Scott South Pole Station — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": -28,
+      "julAvgC": -60,
+      "avgWindKmh": 21
+    }
+  },
+  {
+    "id": "palmer",
+    "name": "Palmer Station",
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸",
+    "operator": "United States Antarctic Program (NSF)",
+    "region": "Anvers Island, Antarctic Peninsula",
+    "lat": -64.7742,
+    "lng": -64.0531,
+    "elevationM": 8,
+    "establishedYear": 1968,
+    "status": "Year-Round",
+    "summerPop": 46,
+    "winterPop": 19,
+    "researchFocus": [
+      "Marine Biology",
+      "Climate & Glaciology"
+    ],
+    "primaryFields": [
+      "Long-Term Ecological Research (LTER)",
+      "Krill & Penguin Dynamics",
+      "Ocean Acidification"
+    ],
+    "logistics": "Research Icebreaker (ARSV Laurence M. Gould / R/V Nathaniel B. Palmer) · Zodiac Boats — Only US station north of the Antarctic Circle; lacks a runway and relies strictly on ocean-going research vessels crossing Drake Passage.",
+    "resupplyLogistics": {
+      "methods": [
+        "Research Icebreaker (ARSV Laurence M. Gould / R/V Nathaniel B. Palmer)",
+        "Zodiac Boats"
+      ],
+      "nearestAirfieldOrPort": "Hero Inlet Deep-Water Pier (4-day sail from Punta Arenas)",
+      "summary": "Only US station north of the Antarctic Circle; lacks a runway and relies strictly on ocean-going research vessels crossing Drake Passage."
+    },
+    "description": "Intimate marine biology outpost tucked into Arthur Harbor on the rapidly warming Western Antarctic Peninsula.",
+    "notableFact": "Features direct seawater aquarium tanks that let marine biologists study live Antarctic icefish possessing antifreeze blood proteins.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Greetings_From_Palmer_Station%2C_Antarctica.jpg",
+    "imageCaption": "Greetings From Palmer Station, Antarctica — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": 2,
+      "julAvgC": -8,
+      "avgWindKmh": 26
+    }
+  },
+  {
+    "id": "scott-base",
+    "name": "Scott Base",
+    "country": "New Zealand",
+    "countryCode": "NZ",
+    "flag": "🇳🇿",
+    "operator": "Antarctica New Zealand",
+    "region": "Pram Point, Ross Island",
+    "lat": -77.849,
+    "lng": 166.764,
+    "elevationM": 10,
+    "establishedYear": 1957,
+    "status": "Year-Round",
+    "summerPop": 86,
+    "winterPop": 14,
+    "researchFocus": [
+      "Climate & Glaciology",
+      "Geology",
+      "Marine Biology"
+    ],
+    "primaryFields": [
+      "Ross Ice Shelf Drilling",
+      "Sea-Ice Biodiversity",
+      "Earthquake & Geomagnetic Arrays"
+    ],
+    "logistics": "RNZAF Boeing 757 / C-130J · HMNZS Aotearoa Supply Tanker · Shared USAP Airlift — Shares joint logistics pool with adjacent McMurdo Station (3 km away via Scott Base Road) and runs wind turbines across Crater Hill.",
+    "resupplyLogistics": {
+      "methods": [
+        "RNZAF Boeing 757 / C-130J",
+        "HMNZS Aotearoa Supply Tanker",
+        "Shared USAP Airlift"
+      ],
+      "nearestAirfieldOrPort": "Phoenix Airfield (18 km) / McMurdo Ice Pier",
+      "summary": "Shares joint logistics pool with adjacent McMurdo Station (3 km away via Scott Base Road) and runs wind turbines across Crater Hill."
+    },
+    "description": "New Zealand's iconic lime-green polar outpost founded by Sir Edmund Hillary during the 1957 Commonwealth Trans-Antarctic Expedition.",
+    "notableFact": "Currently undergoing a complete 3-building modern redevelopment to operate largely on wind energy.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Scott_Base_from_air.jpg",
+    "imageCaption": "Scott Base — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": -4,
+      "julAvgC": -27,
+      "avgWindKmh": 24
+    }
+  },
+  {
+    "id": "vostok",
+    "name": "Vostok Station",
+    "country": "Russia",
+    "countryCode": "RU",
+    "flag": "🇷🇺",
+    "operator": "Arctic and Antarctic Research Institute (AARI)",
+    "region": "Southern Pole of Cold, East Antarctica",
+    "lat": -78.4645,
+    "lng": 106.8373,
+    "elevationM": 3488,
+    "establishedYear": 1957,
+    "status": "Year-Round",
+    "summerPop": 30,
+    "winterPop": 15,
+    "researchFocus": [
+      "Climate & Glaciology",
+      "Geology"
+    ],
+    "primaryFields": [
+      "Subglacial Lake Vostok Exploration",
+      "420,000-Year Ice Cores",
+      "Extreme Cold Medicine"
+    ],
+    "logistics": "1,400 km Overland Sled Convoy from Progress Station · Basler BT-67 Ski Plane — Modernized in 2024 with a new 5-module Vostok Wintering Complex hauled across 1,400 km of high-altitude polar plateau.",
+    "resupplyLogistics": {
+      "methods": [
+        "1,400 km Overland Sled Convoy from Progress Station",
+        "Basler BT-67 Ski Plane"
+      ],
+      "nearestAirfieldOrPort": "Progress Station (Larsemann Hills) Coastal Staging",
+      "summary": "Modernized in 2024 with a new 5-module Vostok Wintering Complex hauled across 1,400 km of high-altitude polar plateau."
+    },
+    "description": "Earth's coldest inhabited scientific outpost, situated above the immense liquid subglacial Lake Vostok sealed under 4 km of ice.",
+    "notableFact": "Recorded the lowest natural surface temperature ever measured on Earth: -89.2 °C (-128.6 °F) on July 21, 1983.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Vostok_Station_2024.png/1280px-Vostok_Station_2024.png",
+    "imageCaption": "Vostok Station — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": -32,
+      "julAvgC": -67,
+      "avgWindKmh": 19
+    }
+  },
+  {
+    "id": "bellingshausen",
+    "name": "Bellingshausen Station",
+    "country": "Russia",
+    "countryCode": "RU",
+    "flag": "🇷🇺",
+    "operator": "Arctic and Antarctic Research Institute (AARI)",
+    "region": "King George Island, South Shetland Islands",
+    "lat": -62.1981,
+    "lng": -58.96,
+    "elevationM": 15,
+    "establishedYear": 1968,
+    "status": "Year-Round",
+    "summerPop": 38,
+    "winterPop": 25,
+    "researchFocus": [
+      "Climate & Glaciology",
+      "Geology"
+    ],
+    "primaryFields": [
+      "Meteorological Synoptics",
+      "Permafrost Active-Layer Monitoring",
+      "Geodetic Mapping"
+    ],
+    "logistics": "R/V Akademik Fedorov · Chilean Teniente Marsh Gravel Runway (Adjacent) — Connected by gravel track to Chile's Frei Base airfield, making it one of the most accessible logistics gateways in Antarctica.",
+    "resupplyLogistics": {
+      "methods": [
+        "R/V Akademik Fedorov",
+        "Chilean Teniente Marsh Gravel Runway (Adjacent)"
+      ],
+      "nearestAirfieldOrPort": "Fildes Peninsula Airfield & Maxwell Bay Anchorage",
+      "summary": "Connected by gravel track to Chile's Frei Base airfield, making it one of the most accessible logistics gateways in Antarctica."
+    },
+    "description": "Historic Soviet-era coastal base overlooking Maxwell Bay, sharing Fildes Peninsula with stations from Chile, China, and Uruguay.",
+    "notableFact": "Home to Trinity Church, the world's southernmost permanently staffed Eastern Orthodox wooden church built from Siberian cedar.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Bellingshausen_Base_IMG_6019.JPG/1280px-Bellingshausen_Base_IMG_6019.JPG",
+    "imageCaption": "Bellingshausen Station — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": 2,
+      "julAvgC": -6,
+      "avgWindKmh": 33
+    }
+  },
+  {
+    "id": "rothera",
+    "name": "Rothera Research Station",
+    "country": "United Kingdom",
+    "countryCode": "UK",
+    "flag": "🇬🇧",
+    "operator": "British Antarctic Survey (BAS)",
+    "region": "Adelaide Island, Marguerite Bay",
+    "lat": -67.5684,
+    "lng": -68.1257,
+    "elevationM": 4,
+    "establishedYear": 1975,
+    "status": "Year-Round",
+    "summerPop": 136,
+    "winterPop": 27,
+    "researchFocus": [
+      "Marine Biology",
+      "Climate & Glaciology"
+    ],
+    "primaryFields": [
+      "Deep-Field Air Operations",
+      "SCUBA Polar Marine Ecology",
+      "Space Weather & Meteorology"
+    ],
+    "logistics": "RRS Sir David Attenborough · Dash-7 Intercontinental Flight · Twin Otter Ski Fleet — Primary British Antarctic air-sea hub linking Falkland Islands Dash-7 flights with inland Twin Otter field deployments.",
+    "resupplyLogistics": {
+      "methods": [
+        "RRS Sir David Attenborough",
+        "Dash-7 Intercontinental Flight",
+        "Twin Otter Ski Fleet"
+      ],
+      "nearestAirfieldOrPort": "Rothera 900 m Crushed-Rock Runway & Discovery Wharf",
+      "summary": "Primary British Antarctic air-sea hub linking Falkland Islands Dash-7 flights with inland Twin Otter field deployments."
+    },
+    "description": "The British Antarctic Survey's flagship logistics and marine science center perched on Rothera Point beside rugged glaciers.",
+    "notableFact": "Includes the Bonner Laboratory's decompression chamber and year-round under-ice scientific SCUBA diving pier.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Rothera-02.jpg/1280px-Rothera-02.jpg",
+    "imageCaption": "Rothera Research Station — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": 1,
+      "julAvgC": -12,
+      "avgWindKmh": 27
+    }
+  },
+  {
+    "id": "halley-vi",
+    "name": "Halley VI Research Station",
+    "country": "United Kingdom",
+    "countryCode": "UK",
+    "flag": "🇬🇧",
+    "operator": "British Antarctic Survey (BAS)",
+    "region": "Brunt Ice Shelf, Weddell Sea",
+    "lat": -75.5681,
+    "lng": -25.5083,
+    "elevationM": 30,
+    "establishedYear": 1956,
+    "status": "Summer-Only",
+    "summerPop": 70,
+    "winterPop": 0,
+    "researchFocus": [
+      "Climate & Glaciology",
+      "Astronomy"
+    ],
+    "primaryFields": [
+      "Stratospheric Ozone Monitoring",
+      "Space Weather Magnetometers",
+      "Ice Shelf Fracture Mechanics"
+    ],
+    "logistics": "RRS Sir David Attenborough · Twin Otter Aircraft · Heavy Tractor Relocation — Eight hydraulic ski-mounted modules that were towed 23 km upstream in 2017 to evade giant ice chasms; operates autonomously via micro-turbine in winter.",
+    "resupplyLogistics": {
+      "methods": [
+        "RRS Sir David Attenborough",
+        "Twin Otter Aircraft",
+        "Heavy Tractor Relocation"
+      ],
+      "nearestAirfieldOrPort": "Brunt Ice Shelf Ice Creek / Rothera Air Link",
+      "summary": "Eight hydraulic ski-mounted modules that were towed 23 km upstream in 2017 to evade giant ice chasms; operates autonomously via micro-turbine in winter."
+    },
+    "description": "Award-winning relocatable modular station on the floating Brunt Ice Shelf where scientists originally discovered the Antarctic ozone hole.",
+    "notableFact": "First fully relocatable research base in Antarctica—each blue and red pod lifts hydraulically onto giant steel skis.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Halley_VI_Antarctic_Research_Station_-_Science_modules.jpg/1280px-Halley_VI_Antarctic_Research_Station_-_Science_modules.jpg",
+    "imageCaption": "Halley Research Station — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": -5,
+      "julAvgC": -29,
+      "avgWindKmh": 30
+    }
+  },
+  {
+    "id": "great-wall",
+    "name": "Great Wall Station",
+    "country": "China",
+    "countryCode": "CN",
+    "flag": "🇨🇳",
+    "operator": "Polar Research Institute of China (PRIC)",
+    "region": "King George Island, Fildes Peninsula",
+    "lat": -62.2167,
+    "lng": -58.9617,
+    "elevationM": 10,
+    "establishedYear": 1985,
+    "status": "Year-Round",
+    "summerPop": 60,
+    "winterPop": 20,
+    "researchFocus": [
+      "Marine Biology",
+      "Geology",
+      "Climate & Glaciology"
+    ],
+    "primaryFields": [
+      "Sub-Antarctic Ecosystem Monitoring",
+      "Seismology",
+      "Coastal Geomorphology"
+    ],
+    "logistics": "Icebreaker Xue Long / Xue Long 2 · Basler Xueying 601 · Frei Runway Transfers — Resupplied via Chinese icebreakers and commercial charter flights from Punta Arenas to adjacent King George Island airstrip.",
+    "resupplyLogistics": {
+      "methods": [
+        "Icebreaker Xue Long / Xue Long 2",
+        "Basler Xueying 601",
+        "Frei Runway Transfers"
+      ],
+      "nearestAirfieldOrPort": "Maxwell Bay Pier & Teniente Marsh Airfield (2 km)",
+      "summary": "Resupplied via Chinese icebreakers and commercial charter flights from Punta Arenas to adjacent King George Island airstrip."
+    },
+    "description": "China's first Antarctic research station, positioned in the maritime sub-Antarctic zone near dense penguin and seabird rookeries.",
+    "notableFact": "Designated Antarctic Specially Protected Area monitoring site for multi-decadal vegetation and ornithology censuses.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/Antarctic_Great_Wall_Station.JPG",
+    "imageCaption": "Great Wall Station (Antarctica) — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": 2,
+      "julAvgC": -6,
+      "avgWindKmh": 32
+    }
+  },
+  {
+    "id": "zhongshan",
+    "name": "Zhongshan Station",
+    "country": "China",
+    "countryCode": "CN",
+    "flag": "🇨🇳",
+    "operator": "Polar Research Institute of China (PRIC)",
+    "region": "Larsemann Hills, Prydz Bay",
+    "lat": -69.3736,
+    "lng": 76.3722,
+    "elevationM": 11,
+    "establishedYear": 1989,
+    "status": "Year-Round",
+    "summerPop": 60,
+    "winterPop": 25,
+    "researchFocus": [
+      "Climate & Glaciology",
+      "Astronomy",
+      "Geology"
+    ],
+    "primaryFields": [
+      "Upper-Atmosphere Conjugate Aurora",
+      "Sea-Ice Acoustics",
+      "Dome A Traverse Logistics"
+    ],
+    "logistics": "Icebreakers Xue Long & Xue Long 2 · Ka-32 Helicopters · PistenBully Convoy — Serves as China's primary East Antarctic staging port launching 1,250 km tractor traverses toward Taishan and Kunlun stations.",
+    "resupplyLogistics": {
+      "methods": [
+        "Icebreakers Xue Long & Xue Long 2",
+        "Ka-32 Helicopters",
+        "PistenBully Convoy"
+      ],
+      "nearestAirfieldOrPort": "Prydz Bay Fast-Ice Berth / Inland Blue-Ice Skiway",
+      "summary": "Serves as China's primary East Antarctic staging port launching 1,250 km tractor traverses toward Taishan and Kunlun stations."
+    },
+    "description": "Major East Antarctic coastal hub situated near India's Bharati and Russia's Progress stations along the rocky Larsemann Hills.",
+    "notableFact": "Geomagnetically conjugate to Svalbard in the Arctic, allowing simultaneous aurora twin-hemisphere imaging.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Zhong_shan-ant_hg.jpg/1280px-Zhong_shan-ant_hg.jpg",
+    "imageCaption": "Zhongshan Station (Antarctica) — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": 0,
+      "julAvgC": -18,
+      "avgWindKmh": 31
+    }
+  },
+  {
+    "id": "kunlun",
+    "name": "Kunlun Station",
+    "country": "China",
+    "countryCode": "CN",
+    "flag": "🇨🇳",
+    "operator": "Polar Research Institute of China (PRIC)",
+    "region": "Dome Argus (Dome A), Polar Plateau",
+    "lat": -80.4169,
+    "lng": 77.1161,
+    "elevationM": 4087,
+    "establishedYear": 2009,
+    "status": "Summer-Only",
+    "summerPop": 24,
+    "winterPop": 0,
+    "researchFocus": [
+      "Astronomy",
+      "Climate & Glaciology"
+    ],
+    "primaryFields": [
+      "Terahertz & Optical Time-Domain Astronomy",
+      "Oldest Ice Drilling (>1M yr)",
+      "Ice-Sheet Subglacial Radar"
+    ],
+    "logistics": "1,250 km Overland Tractor Traverse from Zhongshan — Extreme-altitude expedition outpost accessible only during brief 3-week January windows via heavy tracked convoy across crevasse fields.",
+    "resupplyLogistics": {
+      "methods": [
+        "1,250 km Overland Tractor Traverse from Zhongshan"
+      ],
+      "nearestAirfieldOrPort": "Zhongshan Coastal Base (via Taishan Station)",
+      "summary": "Extreme-altitude expedition outpost accessible only during brief 3-week January windows via heavy tracked convoy across crevasse fields."
+    },
+    "description": "The highest-elevation research station on Earth's ice sheets, crowning Dome Argus at 4,087 meters above sea level.",
+    "notableFact": "Boasts the sharpest astronomical seeing conditions on Earth due to ultra-dry air and negligible atmospheric turbulence.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Antarctica_Siple_Dome_Field_Camp.jpg/1280px-Antarctica_Siple_Dome_Field_Camp.jpg",
+    "imageCaption": "High-altitude Antarctic Ice Dome Research Camp — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": -35,
+      "julAvgC": -74,
+      "avgWindKmh": 16
+    }
+  },
+  {
+    "id": "casey",
+    "name": "Casey Station",
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺",
+    "operator": "Australian Antarctic Division (AAD)",
+    "region": "Bailey Peninsula, Windmill Islands",
+    "lat": -66.2825,
+    "lng": 110.5269,
+    "elevationM": 42,
+    "establishedYear": 1969,
+    "status": "Year-Round",
+    "summerPop": 100,
+    "winterPop": 24,
+    "researchFocus": [
+      "Climate & Glaciology",
+      "Marine Biology"
+    ],
+    "primaryFields": [
+      "Totten Glacier Basal Melt",
+      "Moss Bed Climate Indicators",
+      "Intercontinental Airlink"
+    ],
+    "logistics": "RSV Nuyina Icebreaker · A319 Wilkins Runway Flights from Hobart — Connected directly to Hobart, Tasmania in 4.5 hours via Wilkins Aerodrome glacial runway, plus annual heavy cargo delivery by RSV Nuyina.",
+    "resupplyLogistics": {
+      "methods": [
+        "RSV Nuyina Icebreaker",
+        "A319 Wilkins Runway Flights from Hobart"
+      ],
+      "nearestAirfieldOrPort": "Wilkins Blue-Ice Aerodrome (70 km inland)",
+      "summary": "Connected directly to Hobart, Tasmania in 4.5 hours via Wilkins Aerodrome glacial runway, plus annual heavy cargo delivery by RSV Nuyina."
+    },
+    "description": "Australia's bright-red modular station overlooking Vincennes Bay, serving as the aviation gateway to East Antarctica.",
+    "notableFact": "Adjacent Windmill Islands host some of the most extensive ancient moss beds on the Antarctic continent.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Casey_Station_November_2005.jpg/1280px-Casey_Station_November_2005.jpg",
+    "imageCaption": "Casey Station — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": 0,
+      "julAvgC": -15,
+      "avgWindKmh": 36
+    }
+  },
+  {
+    "id": "davis",
+    "name": "Davis Research Station",
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺",
+    "operator": "Australian Antarctic Division (AAD)",
+    "region": "Vestfold Hills, Princess Elizabeth Land",
+    "lat": -68.5762,
+    "lng": 77.9695,
+    "elevationM": 13,
+    "establishedYear": 1957,
+    "status": "Year-Round",
+    "summerPop": 90,
+    "winterPop": 22,
+    "researchFocus": [
+      "Climate & Glaciology",
+      "Marine Biology",
+      "Geology"
+    ],
+    "primaryFields": [
+      "Hypersaline Lake Microbiology",
+      "LIDAR Mesosphere Lasers",
+      "Amery Ice Shelf Studies"
+    ],
+    "logistics": "RSV Nuyina Icebreaker · Basler BT-67 Ski Plane · Sikorsky Helicopters — Supported by RSV Nuyina coastal supply voyages and intra-continental ski-equipped flights linking Casey, Davis, and Mawson.",
+    "resupplyLogistics": {
+      "methods": [
+        "RSV Nuyina Icebreaker",
+        "Basler BT-67 Ski Plane",
+        "Sikorsky Helicopters"
+      ],
+      "nearestAirfieldOrPort": "Davis Plateau Skiway & Offshore Ice Anchorage",
+      "summary": "Supported by RSV Nuyina coastal supply voyages and intra-continental ski-equipped flights linking Casey, Davis, and Mawson."
+    },
+    "description": "Located in the unusually ice-free Vestfold Hills oasis dotted with over 300 hypersaline and freshwater glacial lakes.",
+    "notableFact": "Nicknamed the 'Riviera of the South' for its arid microclimate and proximity to Emperor penguin colonies at Amanda Bay.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Davis_Station_November_2005.jpg/1280px-Davis_Station_November_2005.jpg",
+    "imageCaption": "Davis Station — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": 1,
+      "julAvgC": -18,
+      "avgWindKmh": 25
+    }
+  },
+  {
+    "id": "mawson",
+    "name": "Mawson Station",
+    "country": "Australia",
+    "countryCode": "AU",
+    "flag": "🇦🇺",
+    "operator": "Australian Antarctic Division (AAD)",
+    "region": "Holme Bay, Mac. Robertson Land",
+    "lat": -67.6028,
+    "lng": 62.8742,
+    "elevationM": 15,
+    "establishedYear": 1954,
+    "status": "Year-Round",
+    "summerPop": 50,
+    "winterPop": 20,
+    "researchFocus": [
+      "Climate & Glaciology",
+      "Astronomy",
+      "Marine Biology"
+    ],
+    "primaryFields": [
+      "Cosmic Ray Muon Telescopes",
+      "Emperor Penguin GPS Tracking",
+      "Katabatic Wind Energy"
+    ],
+    "logistics": "RSV Nuyina Icebreaker · Twin Otter / Basler Skiway · Barge Lighter — Backed against the steep blue-ice plateau with twin 300 kW wind turbines generating up to 70% of station electricity from fierce katabatic winds.",
+    "resupplyLogistics": {
+      "methods": [
+        "RSV Nuyina Icebreaker",
+        "Twin Otter / Basler Skiway",
+        "Barge Lighter"
+      ],
+      "nearestAirfieldOrPort": "Horseshoe Harbour Natural Rock Anchorage",
+      "summary": "Backed against the steep blue-ice plateau with twin 300 kW wind turbines generating up to 70% of station electricity from fierce katabatic winds."
+    },
+    "description": "The longest continuously occupied research station in continental Antarctica, anchored to granite outcrops in Horseshoe Harbour.",
+    "notableFact": "Houses an underground cosmic ray laboratory excavated directly into solid Antarctic granite bedrock.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Mawson_from_Welch_Island_Dec_26_2008_pjs.jpg/1280px-Mawson_from_Welch_Island_Dec_26_2008_pjs.jpg",
+    "imageCaption": "Mawson Station — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": 0,
+      "julAvgC": -18,
+      "avgWindKmh": 42
+    }
+  },
+  {
+    "id": "esperanza",
+    "name": "Esperanza Base",
+    "country": "Argentina",
+    "countryCode": "AR",
+    "flag": "🇦🇷",
+    "operator": "Instituto Antártico Argentino (IAA) / Ejército Argentino",
+    "region": "Hope Bay, Trinity Peninsula",
+    "lat": -63.3981,
+    "lng": -56.9972,
+    "elevationM": 25,
+    "establishedYear": 1953,
+    "status": "Year-Round",
+    "summerPop": 116,
+    "winterPop": 55,
+    "researchFocus": [
+      "Climate & Glaciology",
+      "Geology",
+      "Marine Biology"
+    ],
+    "primaryFields": [
+      "Glaciology & Permafrost Monitoring",
+      "Seismology",
+      "Paleontology (Mount Flora)",
+      "Long-Term Meteorology"
+    ],
+    "logistics": "Icebreaker ARA Almirante Irízar · Sea King Helicopters · Polar Transport Vessel — Resupplied every austral summer by Argentina's heavy icebreaker ARA Almirante Irízar and helicopters; hosts civilian families, a school, and Antarctica's LRA36 radio station.",
+    "resupplyLogistics": {
+      "methods": [
+        "Icebreaker ARA Almirante Irízar",
+        "Sea King Helicopters",
+        "Polar Transport Vessel"
+      ],
+      "nearestAirfieldOrPort": "Hope Bay Anchorage & Marambio Air Link",
+      "summary": "Resupplied every austral summer by Argentina's heavy icebreaker ARA Almirante Irízar and helicopters; hosts civilian families, a school, and Antarctica's LRA36 radio station."
+    },
+    "description": "Argentina's historic stone-and-steel settlement overlooking Hope Bay at the tip of the Antarctic Peninsula, uniquely home to wintering scientists and families.",
+    "notableFact": "Birthplace of Emilio Palma in 1978—the first documented human born on the Antarctic continent—and site of the 1903 Stone Hut.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Hope_Bay-2016-Trinity_Peninsula%E2%80%93Esperanza_Station_03.jpg/1280px-Hope_Bay-2016-Trinity_Peninsula%E2%80%93Esperanza_Station_03.jpg",
+    "imageCaption": "Esperanza Base — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": 1,
+      "julAvgC": -11,
+      "avgWindKmh": 36
+    }
+  },
+  {
+    "id": "marambio",
+    "name": "Marambio Base",
+    "country": "Argentina",
+    "countryCode": "AR",
+    "flag": "🇦🇷",
+    "operator": "Instituto Antártico Argentino / Fuerza Aérea",
+    "region": "Seymour Island (Marambio Island), Weddell Sea",
+    "lat": -64.2411,
+    "lng": -56.6258,
+    "elevationM": 198,
+    "establishedYear": 1969,
+    "status": "Year-Round",
+    "summerPop": 165,
+    "winterPop": 55,
+    "researchFocus": [
+      "Geology",
+      "Climate & Glaciology"
+    ],
+    "primaryFields": [
+      "Cretaceous-Paleogene Fossil Beds",
+      "Ozonsonde Balloon Launches",
+      "Aviation Meteorology"
+    ],
+    "logistics": "C-130 Hercules Wheeled Landing · Bell 212 Helicopters · ARA Almirante Irízar — Antarctica's first wheeled dirt airfield built atop a 200 m wind-scoured mesa, enabling year-round C-130 logistics from Río Gallegos.",
+    "resupplyLogistics": {
+      "methods": [
+        "C-130 Hercules Wheeled Landing",
+        "Bell 212 Helicopters",
+        "ARA Almirante Irízar"
+      ],
+      "nearestAirfieldOrPort": "Marambio 1,200 m Permafrost Dirt Runway",
+      "summary": "Antarctica's first wheeled dirt airfield built atop a 200 m wind-scoured mesa, enabling year-round C-130 logistics from Río Gallegos."
+    },
+    "description": "Argentina's premier Antarctic aviation hub perched high on fossil-rich Seymour Island overlooking icebergs of the Weddell Sea.",
+    "notableFact": "Adjacent outcrops preserve rare 66-million-year-old giant penguin and marine reptile fossils.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/B.MARAMBIO.JPG",
+    "imageCaption": "Marambio Base — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": -1,
+      "julAvgC": -15,
+      "avgWindKmh": 37
+    }
+  },
+  {
+    "id": "belgrano-ii",
+    "name": "Belgrano II Base",
+    "country": "Argentina",
+    "countryCode": "AR",
+    "flag": "🇦🇷",
+    "operator": "Instituto Antártico Argentino (IAA)",
+    "region": "Bertrab Nunatak, Coats Land",
+    "lat": -77.874,
+    "lng": -34.626,
+    "elevationM": 256,
+    "establishedYear": 1979,
+    "status": "Year-Round",
+    "summerPop": 24,
+    "winterPop": 19,
+    "researchFocus": [
+      "Astronomy",
+      "Climate & Glaciology"
+    ],
+    "primaryFields": [
+      "Auroral Spectroscopy",
+      "Ozone Column Sounding",
+      "Lidar & Geodesy"
+    ],
+    "logistics": "Icebreaker ARA Almirante Irízar · Sea King Helicopters · Snowcat Ice Shelf Hauling — Isolated deep in the southern Weddell Sea; requires heavy icebreaker penetration through multi-year pack ice or Basler ski flights.",
+    "resupplyLogistics": {
+      "methods": [
+        "Icebreaker ARA Almirante Irízar",
+        "Sea King Helicopters",
+        "Snowcat Ice Shelf Hauling"
+      ],
+      "nearestAirfieldOrPort": "Vahsel Bay / Filchner Ice Shelf Edge",
+      "summary": "Isolated deep in the southern Weddell Sea; requires heavy icebreaker penetration through multi-year pack ice or Basler ski flights."
+    },
+    "description": "One of the southernmost bases built on solid rock nunatak rather than moving ice, enduring four continuous months of polar night.",
+    "notableFact": "Features 150-meter-long ice tunnels carved directly beneath the glacial flank for cryogenic storage and a chapel.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Base_Belgrano.jpg/1280px-Base_Belgrano.jpg",
+    "imageCaption": "Belgrano II Base — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": -5,
+      "julAvgC": -24,
+      "avgWindKmh": 28
+    }
+  },
+  {
+    "id": "frei",
+    "name": "Base Presidente Eduardo Frei",
+    "country": "Chile",
+    "countryCode": "CL",
+    "flag": "🇨🇱",
+    "operator": "Instituto Antártico Chileno (INACH) & FACh",
+    "region": "King George Island, Fildes Peninsula",
+    "lat": -62.1997,
+    "lng": -58.9839,
+    "elevationM": 10,
+    "establishedYear": 1969,
+    "status": "Year-Round",
+    "summerPop": 150,
+    "winterPop": 80,
+    "researchFocus": [
+      "Climate & Glaciology",
+      "Marine Biology"
+    ],
+    "primaryFields": [
+      "Antarctic Weather Forecasting",
+      "Peninsula Glaciology",
+      "Air-Sea Rescue Coordination"
+    ],
+    "logistics": "Teniente Rodolfo Marsh Runway · Chilean Navy Icebreaker Almirante Viel · Commercial BAE-146 Air-Cruise — The aviation gateway to the Antarctic Peninsula, handling scientific flights, medical evacuations, and fly-cruise tourist charters.",
+    "resupplyLogistics": {
+      "methods": [
+        "Teniente Rodolfo Marsh Runway",
+        "Chilean Navy Icebreaker Almirante Viel",
+        "Commercial BAE-146 Air-Cruise"
+      ],
+      "nearestAirfieldOrPort": "Teniente R. Marsh 1,292 m Runway (2.5 hr flight from Punta Arenas)",
+      "summary": "The aviation gateway to the Antarctic Peninsula, handling scientific flights, medical evacuations, and fly-cruise tourist charters."
+    },
+    "description": "Chile's largest Antarctic village and airfield complex—including Villa Las Estrellas with a post office, clinic, bank, and school.",
+    "notableFact": "Serves as the landing strip for 'air-cruise' expeditions that skip the rough Drake Passage crossing.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Villa_Las_Estrellas_en_invierno.jpg/1280px-Villa_Las_Estrellas_en_invierno.jpg",
+    "imageCaption": "Villa Las Estrellas en invierno — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": 2,
+      "julAvgC": -6,
+      "avgWindKmh": 33
+    }
+  },
+  {
+    "id": "neumayer-iii",
+    "name": "Neumayer-Station III",
+    "country": "Germany",
+    "countryCode": "DE",
+    "flag": "🇩🇪",
+    "operator": "Alfred Wegener Institute (AWI)",
+    "region": "Ekström Ice Shelf, Atka Bay",
+    "lat": -70.6667,
+    "lng": -8.2667,
+    "elevationM": 43,
+    "establishedYear": 2009,
+    "status": "Year-Round",
+    "summerPop": 50,
+    "winterPop": 9,
+    "researchFocus": [
+      "Climate & Glaciology",
+      "Marine Biology",
+      "Geology"
+    ],
+    "primaryFields": [
+      "PALAOA Underwater Acoustic Observatory",
+      "Infrasound & Nuclear Test Ban Monitoring",
+      "Emperor Penguin Colony Telemetry"
+    ],
+    "logistics": "Research Icebreaker RV Polarstern · DROMLAN Basler Airlift · PistenBully Shelf Convoys — Supported each austral summer by Germany's RV Polarstern; 16 hydraulic legs lift the 2,300-ton structure upward every winter as snow accumulates.",
+    "resupplyLogistics": {
+      "methods": [
+        "Research Icebreaker RV Polarstern",
+        "DROMLAN Basler Airlift",
+        "PistenBully Shelf Convoys"
+      ],
+      "nearestAirfieldOrPort": "Atka Bay Ice Edge Ramp (16 km)",
+      "summary": "Supported each austral summer by Germany's RV Polarstern; 16 hydraulic legs lift the 2,300-ton structure upward every winter as snow accumulates."
+    },
+    "description": "Sleek aerodynamic laboratory floating atop the 200-meter-thick Ekström Ice Shelf that physically jacks itself above accumulating snowdrifts.",
+    "notableFact": "Streams live under-ice hydrophone audio capturing Weddell seal songs and cracking shelf ice.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Neumayer_Station_Antarctica_2009-12_2.jpg/1280px-Neumayer_Station_Antarctica_2009-12_2.jpg",
+    "imageCaption": "Neumayer Station III — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": -4,
+      "julAvgC": -25,
+      "avgWindKmh": 35
+    }
+  },
+  {
+    "id": "concordia",
+    "name": "Concordia Station",
+    "country": "France / Italy",
+    "countryCode": "FR/IT",
+    "flag": "🇫🇷🇮🇹",
+    "operator": "IPEV (France) & PNRA (Italy)",
+    "region": "Dome C, East Antarctic Plateau",
+    "lat": -75.0997,
+    "lng": 123.3322,
+    "elevationM": 3233,
+    "establishedYear": 2005,
+    "status": "Year-Round",
+    "summerPop": 80,
+    "winterPop": 16,
+    "researchFocus": [
+      "Climate & Glaciology",
+      "Astronomy"
+    ],
+    "primaryFields": [
+      "Beyond EPICA 1.5-Million-Year Ice Core",
+      "ESA Spaceflight Isolation Psychology",
+      "Infrared Exoplanet Astronomy"
+    ],
+    "logistics": "1,100 km French-Italian Raid Traverse from Dumont d'Urville · Basler Ski Flights from Mario Zucchelli — Twin cylindrical towers connected by skybridge; during winter (Feb–Nov), crew is 100% isolated as temperatures plummet past -80 °C.",
+    "resupplyLogistics": {
+      "methods": [
+        "1,100 km French-Italian Raid Traverse from Dumont d'Urville",
+        "Basler Ski Flights from Mario Zucchelli"
+      ],
+      "nearestAirfieldOrPort": "Cap Prud'homme Coastal Staging / Mario Zucchelli Station",
+      "summary": "Twin cylindrical towers connected by skybridge; during winter (Feb–Nov), crew is 100% isolated as temperatures plummet past -80 °C."
+    },
+    "description": "Binational French-Italian fortress nicknamed 'White Mars' at Dome C—an analog lab for long-duration human space missions.",
+    "notableFact": "Drilled the famous EPICA ice core revealing 800,000 years of glacial cycles and is now targeting 1.5-million-year-old ice.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/ConcordiaFromTower.jpg",
+    "imageCaption": "Concordia Station — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": -30,
+      "julAvgC": -64,
+      "avgWindKmh": 14
+    }
+  },
+  {
+    "id": "jang-bogo",
+    "name": "Jang Bogo Station",
+    "country": "South Korea",
+    "countryCode": "KR",
+    "flag": "🇰🇷",
+    "operator": "Korea Polar Research Institute (KOPRI)",
+    "region": "Terra Nova Bay, Victoria Land",
+    "lat": -74.6239,
+    "lng": 164.2286,
+    "elevationM": 36,
+    "establishedYear": 2014,
+    "status": "Year-Round",
+    "summerPop": 62,
+    "winterPop": 16,
+    "researchFocus": [
+      "Geology",
+      "Climate & Glaciology",
+      "Marine Biology"
+    ],
+    "primaryFields": [
+      "Mount Melbourne Volcanism",
+      "Nansen Ice Shelf Dynamics",
+      "K-Route Inland Traverse"
+    ],
+    "logistics": "Icebreaker RV Araon · Browning Pass Blue-Ice Skiway · C-130 / Basler Transfers — Aerodynamic triple-wing station powered by solar and wind microgrids; resupplied every season by South Korea's icebreaker RV Araon.",
+    "resupplyLogistics": {
+      "methods": [
+        "Icebreaker RV Araon",
+        "Browning Pass Blue-Ice Skiway",
+        "C-130 / Basler Transfers"
+      ],
+      "nearestAirfieldOrPort": "Terra Nova Bay Anchorage / Mario Zucchelli (10 km)",
+      "summary": "Aerodynamic triple-wing station powered by solar and wind microgrids; resupplied every season by South Korea's icebreaker RV Araon."
+    },
+    "description": "State-of-the-art silver triple-wing station tucked beneath the Transantarctic Mountains beside Terra Nova Bay polynya.",
+    "notableFact": "Operates near the permanently ice-free Terra Nova Bay polynya—a vital natural laboratory for sea-ice formation.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Jang_Bogo_Station_South_View_1.jpg/1280px-Jang_Bogo_Station_South_View_1.jpg",
+    "imageCaption": "Jang Bogo Station — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": -2,
+      "julAvgC": -22,
+      "avgWindKmh": 34
+    }
+  },
+  {
+    "id": "troll",
+    "name": "Troll Station",
+    "country": "Norway",
+    "countryCode": "NO",
+    "flag": "🇳🇴",
+    "operator": "Norwegian Polar Institute (NPI)",
+    "region": "Jutulsessen, Queen Maud Land",
+    "lat": -72.0117,
+    "lng": 2.535,
+    "elevationM": 1275,
+    "establishedYear": 1990,
+    "status": "Year-Round",
+    "summerPop": 45,
+    "winterPop": 7,
+    "researchFocus": [
+      "Climate & Glaciology",
+      "Astronomy"
+    ],
+    "primaryFields": [
+      "Polar Satellite Downlink (KSAT)",
+      "Air Quality & Microplastics",
+      "Glacial Ice Stream Flow"
+    ],
+    "logistics": "Troll Airfield 3,000 m Blue-Ice Runway (Cape Town Charter) · Tracked DROMLAN Convoy — Hub of the multinational DROMLAN aviation network receiving wide-body intercontinental jets straight from Cape Town, South Africa.",
+    "resupplyLogistics": {
+      "methods": [
+        "Troll Airfield 3,000 m Blue-Ice Runway (Cape Town Charter)",
+        "Tracked DROMLAN Convoy"
+      ],
+      "nearestAirfieldOrPort": "Troll Blue-Ice Airfield (7 km from station)",
+      "summary": "Hub of the multinational DROMLAN aviation network receiving wide-body intercontinental jets straight from Cape Town, South Africa."
+    },
+    "description": "Perched high on snow-free bedrock at 1,275 meters in Queen Maud Land, anchoring Norway's polar aviation and satellite telemetry.",
+    "notableFact": "Hosts KSAT TrollSat dishes downloading climate telemetry on every single pass of polar-orbiting Earth satellites.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Troll_research_station_Antarctica.JPG/1280px-Troll_research_station_Antarctica.JPG",
+    "imageCaption": "Troll (research station) — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": -10,
+      "julAvgC": -28,
+      "avgWindKmh": 27
+    }
+  },
+  {
+    "id": "princess-elisabeth",
+    "name": "Princess Elisabeth Antarctica",
+    "country": "Belgium",
+    "countryCode": "BE",
+    "flag": "🇧🇪",
+    "operator": "International Polar Foundation (IPF)",
+    "region": "Utsteinen Nunatak, Sør Rondane Mountains",
+    "lat": -71.95,
+    "lng": 23.3469,
+    "elevationM": 1390,
+    "establishedYear": 2009,
+    "status": "Summer-Only",
+    "summerPop": 40,
+    "winterPop": 0,
+    "researchFocus": [
+      "Climate & Glaciology",
+      "Geology"
+    ],
+    "primaryFields": [
+      "Zero-Emission Smart Microgrids",
+      "Meteorite & Ice Sheet Radar",
+      "Mountain Glaciology"
+    ],
+    "logistics": "Ice-Class Cargo Vessel to Crown Bay · Basler BT-67 · Prinoth Snowcat Convoy — Operates exclusively on solar panels, wind turbines, and smart battery storage with zero fossil fuel heating.",
+    "resupplyLogistics": {
+      "methods": [
+        "Ice-Class Cargo Vessel to Crown Bay",
+        "Basler BT-67",
+        "Prinoth Snowcat Convoy"
+      ],
+      "nearestAirfieldOrPort": "Perennial Utsteinen Snow Runway / Crown Bay (220 km)",
+      "summary": "Operates exclusively on solar panels, wind turbines, and smart battery storage with zero fossil fuel heating."
+    },
+    "description": "The world's first zero-emission Antarctic research station, sculpted out of stainless steel cladding atop a granite ridge.",
+    "notableFact": "Generates 100% of its electricity and heating from renewable wind and solar power while recycling 75% of all greywater.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Station_princesse_%C3%89lisabeth_01.JPG/1280px-Station_princesse_%C3%89lisabeth_01.JPG",
+    "imageCaption": "Princess Elisabeth Antarctica — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": -11,
+      "julAvgC": -30,
+      "avgWindKmh": 29
+    }
+  },
+  {
+    "id": "mario-zucchelli",
+    "name": "Mario Zucchelli Station",
+    "country": "Italy",
+    "countryCode": "IT",
+    "flag": "🇮🇹",
+    "operator": "ENEA / PNRA Italy",
+    "region": "Terra Nova Bay, Victoria Land",
+    "lat": -74.6944,
+    "lng": 164.1136,
+    "elevationM": 15,
+    "establishedYear": 1986,
+    "status": "Summer-Only",
+    "summerPop": 95,
+    "winterPop": 0,
+    "researchFocus": [
+      "Marine Biology",
+      "Geology",
+      "Climate & Glaciology"
+    ],
+    "primaryFields": [
+      "Antarctic Marine Biodiversity",
+      "Transantarctic Geology",
+      "Concordia Flight Staging"
+    ],
+    "logistics": "R/V Laura Bassi Icebreaker · C-130J / Basler BT-67 · Boulder Clay Gravel Runway — Receives intercontinental flights from Christchurch and serves as the coastal airlift staging pad for inland Concordia operations.",
+    "resupplyLogistics": {
+      "methods": [
+        "R/V Laura Bassi Icebreaker",
+        "C-130J / Basler BT-67",
+        "Boulder Clay Gravel Runway"
+      ],
+      "nearestAirfieldOrPort": "Boulder Clay Runway & Tethys Bay Sea-Ice Strip",
+      "summary": "Receives intercontinental flights from Christchurch and serves as the coastal airlift staging pad for inland Concordia operations."
+    },
+    "description": "Italy's lively coastal summer science center commanding panoramic views across Terra Nova Bay and Mount Melbourne.",
+    "notableFact": "Recently inaugurated the permanent Boulder Clay gravel runway, cutting dependence on melting seasonal sea-ice airstrips.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Stazione_Mario_Zucchelli%2C_from_the_air.jpg/1280px-Stazione_Mario_Zucchelli%2C_from_the_air.jpg",
+    "imageCaption": "Zucchelli Station — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": -2,
+      "julAvgC": -22,
+      "avgWindKmh": 33
+    }
+  },
+  {
+    "id": "sanae-iv",
+    "name": "SANAE IV Station",
+    "country": "South Africa",
+    "countryCode": "ZA",
+    "flag": "🇿🇦",
+    "operator": "South African National Antarctic Programme (SANAP)",
+    "region": "Vesleskarvet Nunatak, Queen Maud Land",
+    "lat": -71.6728,
+    "lng": -2.8403,
+    "elevationM": 856,
+    "establishedYear": 1997,
+    "status": "Year-Round",
+    "summerPop": 80,
+    "winterPop": 15,
+    "researchFocus": [
+      "Astronomy",
+      "Geology",
+      "Climate & Glaciology"
+    ],
+    "primaryFields": [
+      "SuperDARN Space Physics Radar",
+      "Earth Observation",
+      "Cosmic Ray Monitoring"
+    ],
+    "logistics": "S.A. Agulhas II Polar Icebreaker · Oryx Helicopters · Challenger Over-Ice Traverse — Three elevated futuristic blocks perched on a 200 m sheer rock cliff, resupplied via South Africa's S.A. Agulhas II.",
+    "resupplyLogistics": {
+      "methods": [
+        "S.A. Agulhas II Polar Icebreaker",
+        "Oryx Helicopters",
+        "Challenger Over-Ice Traverse"
+      ],
+      "nearestAirfieldOrPort": "Penguin Bukta Ice Shelf (160 km north)",
+      "summary": "Three elevated futuristic blocks perched on a 200 m sheer rock cliff, resupplied via South Africa's S.A. Agulhas II."
+    },
+    "description": "Dramatic elevated three-pod fortress bolted into bare basalt cliffs rising above an endless white sea of moving glacial ice.",
+    "notableFact": "Because it sits on solid volcanic bedrock rather than snow, SANAE IV will never be buried like its three predecessors.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/SANAE_IV_from_above_the_northern_buttress.jpg",
+    "imageCaption": "SANAE IV — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": -8,
+      "julAvgC": -26,
+      "avgWindKmh": 36
+    }
+  },
+  {
+    "id": "vernadsky",
+    "name": "Akademik Vernadsky Base",
+    "country": "Ukraine",
+    "countryCode": "UA",
+    "flag": "🇺🇦",
+    "operator": "National Antarctic Scientific Center of Ukraine",
+    "region": "Galindez Island, Argentine Islands",
+    "lat": -65.2456,
+    "lng": -64.2575,
+    "elevationM": 7,
+    "establishedYear": 1947,
+    "status": "Year-Round",
+    "summerPop": 30,
+    "winterPop": 12,
+    "researchFocus": [
+      "Climate & Glaciology",
+      "Marine Biology"
+    ],
+    "primaryFields": [
+      "Stratospheric Ozone Archive",
+      "Ionospheric Electromagnetic Waves",
+      "Gentoo Penguin Expansion"
+    ],
+    "logistics": "Icebreaker R/V Noosfera · Zodiac Tenders — Transferred from UK (formerly Faraday Station) to Ukraine in 1996; resupplied exclusively by Ukraine's icebreaker Noosfera.",
+    "resupplyLogistics": {
+      "methods": [
+        "Icebreaker R/V Noosfera",
+        "Zodiac Tenders"
+      ],
+      "nearestAirfieldOrPort": "Marina Point Landing (Punta Arenas / Ushuaia Sea Route)",
+      "summary": "Transferred from UK (formerly Faraday Station) to Ukraine in 1996; resupplied exclusively by Ukraine's icebreaker Noosfera."
+    },
+    "description": "Historic British-built, Ukrainian-operated meteorological observatory nestled along the scenic Penola Strait.",
+    "notableFact": "Co-authored the 1985 discovery of the Antarctic Ozone Hole and hosts the famous Faraday Bar—world's southernmost public bar.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Vernadsky_Station_in_January_2014.JPG/1280px-Vernadsky_Station_in_January_2014.JPG",
+    "imageCaption": "Vernadsky Research Base — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": 1,
+      "julAvgC": -10,
+      "avgWindKmh": 25
+    }
+  }
+]

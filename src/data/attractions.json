@@ -1,0 +1,202 @@
+[
+  {
+    "id": "ross-ice-shelf",
+    "name": "Ross Ice Shelf",
+    "category": "Ice Formation",
+    "region": "Ross Sea Embayment",
+    "lat": -81.5,
+    "lng": 175,
+    "elevationOrDepthLabel": "Ice Cliff 15–50 m | Thickness up to 750 m",
+    "bestMonths": "January – February",
+    "accessibility": "Deep-South Icebreaker / Scientific Expedition",
+    "summary": "The largest floating ice shelf on Earth—roughly the size of France—forming a towering sheer wall of sculpted blue ice along the southern Ross Sea.",
+    "highlights": [
+      "Covers ~487,000 sq km of floating glacial ice fed by Transantarctic glaciers",
+      "Historic staging ground for Scott's and Amundsen's 1911 South Pole expeditions",
+      "Critical thermal barrier stabilizing West Antarctic Ice Sheet drainage"
+    ],
+    "visitorProtocol": "Observed from ice-strengthened vessels along the Barrier Edge; landings require specialized polar aviation permits.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Corp2401_-_Flickr_-_NOAA_Photo_Library.jpg/1280px-Corp2401_-_Flickr_-_NOAA_Photo_Library.jpg",
+    "imageCaption": "Ross Ice Shelf — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": -8,
+      "julAvgC": -35,
+      "avgWindKmh": 24
+    }
+  },
+  {
+    "id": "mount-erebus",
+    "name": "Mount Erebus",
+    "category": "Volcanic & Geothermal",
+    "region": "Ross Island",
+    "lat": -77.5297,
+    "lng": 167.1667,
+    "elevationOrDepthLabel": "3,794 m (12,448 ft) Active Stratovolcano",
+    "bestMonths": "November – February",
+    "accessibility": "Ross Sea Expedition Vessel / Aerial Overflight",
+    "summary": "Earth's southernmost active volcano, cradling a rare persistent molten lava lake inside its steaming crater and sculpted fumarolic ice towers.",
+    "highlights": [
+      "One of only a handful of volcanoes worldwide with a long-lived convecting lava lake",
+      "Surrounded by surreal 20-meter hollow 'ice chimneys' formed by escaping volcanic steam",
+      "Produces rare 'Erebus crystals' (anorthoclase feldspar) and tiny metallic gold dust emissions"
+    ],
+    "visitorProtocol": "Summit climbs are restricted to certified USAP/Antarctica NZ mountaineering teams; clearly visible from McMurdo Sound ships.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Mt_erebus.jpg",
+    "imageCaption": "Mount Erebus — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": -24,
+      "julAvgC": -48,
+      "avgWindKmh": 36
+    }
+  },
+  {
+    "id": "drake-passage",
+    "name": "Drake Passage",
+    "category": "Maritime Passage",
+    "region": "Between Cape Horn & South Shetland Islands",
+    "lat": -58.5,
+    "lng": -65,
+    "elevationOrDepthLabel": "3,400–4,800 m Ocean Depth | 800 km Span",
+    "bestMonths": "December – March",
+    "accessibility": "Expedition Vessel Crossing (48 hrs)",
+    "summary": "The legendary convergence where the Atlantic, Pacific, and Southern Oceans collide unimpeded around the globe, creating the Polar Front.",
+    "highlights": [
+      "Carries the Antarctic Circumpolar Current—135× the flow of all Earth's rivers combined",
+      "Crosses the Antarctic Convergence where sea temps drop sharply and albatrosses soar",
+      "Alternates between glassy 'Drake Lake' calms and dramatic 10-meter 'Drake Shake' swells"
+    ],
+    "visitorProtocol": "Crossed aboard stabilized PC5/PC6 ice-class ships from Ushuaia, or bypassed via 2-hour BAE-146 flights from Punta Arenas.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/View_from_the_bow_of_the_Fugro_Discovery_in_the_southern_Indian_Ocean_%282%29.jpg/1280px-View_from_the_bow_of_the_Fugro_Discovery_in_the_southern_Indian_Ocean_%282%29.jpg",
+    "imageCaption": "View from the bow of the Fugro Discovery in the southern Indian Ocean (2) — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": 4,
+      "julAvgC": -1,
+      "avgWindKmh": 46
+    }
+  },
+  {
+    "id": "lemaire-channel",
+    "name": "Lemaire Channel",
+    "category": "Maritime Passage",
+    "region": "Danco Coast, Antarctic Peninsula",
+    "lat": -65.075,
+    "lng": -63.95,
+    "elevationOrDepthLabel": "11 km Strait | 1,000 m Granite Cliffs",
+    "bestMonths": "January – March",
+    "accessibility": "Expedition Cruise Transit",
+    "summary": "Nicknamed 'Kodak Gap', this razor-narrow 11-kilometer glacial alley is flanked by jagged 1,000-meter snow-draped peaks and mirror-still berg waters.",
+    "highlights": [
+      "Narrowest navigable corridor narrows to just 600 meters wide between Booth Island and the mainland",
+      "Frequent humpback whale, leopard seal, and crabeater seal sightings on drift floes",
+      "Golden twilight reflections during late Austral summer nights"
+    ],
+    "visitorProtocol": "Early-season brash ice often blocks passage until mid-December; IAATO ship speed limits apply for marine mammals.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Cruise_ship_in_Lemaire_Channel.jpg/1280px-Cruise_ship_in_Lemaire_Channel.jpg",
+    "imageCaption": "Cruise ship in Lemaire Channel — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": 1,
+      "julAvgC": -10,
+      "avgWindKmh": 22
+    }
+  },
+  {
+    "id": "deception-island",
+    "name": "Deception Island",
+    "category": "Volcanic & Geothermal",
+    "region": "South Shetland Islands",
+    "lat": -62.977,
+    "lng": -60.65,
+    "elevationOrDepthLabel": "Collapsed Caldera | Neptune's Bellows Entrance",
+    "bestMonths": "November – March",
+    "accessibility": "Zodiac Landing at Whalers Bay & Telefon Bay",
+    "summary": "A flooded active volcanic caldera where ships thread through the narrow rock cleft of Neptune's Bellows into a steaming black-sand harbor.",
+    "highlights": [
+      "Geothermal springs heat Pendulum Cove and Whalers Bay sands up to 70 °C beneath snow",
+      "Ruins of abandoned early-20th-century Norwegian whaling station and rusted oil boilers",
+      "Home to over 100,000 breeding pairs of chinstrap penguins at Baily Head"
+    ],
+    "visitorProtocol": "Strict IAATO geothermal and heritage conservation zones; seismic activity monitored continuously by Spanish & Argentine vulcanologists.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Deception_island.jpg/1280px-Deception_island.jpg",
+    "imageCaption": "Deception Island — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": 2,
+      "julAvgC": -6,
+      "avgWindKmh": 31
+    }
+  },
+  {
+    "id": "blood-falls",
+    "name": "Blood Falls (Taylor Glacier)",
+    "category": "Geochemical Anomaly",
+    "region": "McMurdo Dry Valleys",
+    "lat": -77.7219,
+    "lng": 162.2739,
+    "elevationOrDepthLabel": "Taylor Glacier Snout | Lake Bonney Basin",
+    "bestMonths": "November – January",
+    "accessibility": "Helicopter / Dry Valleys Scientific Permit",
+    "summary": "A striking crimson cascade erupting from the pure white snout of Taylor Glacier onto ice-covered Lake Bonney in the hyper-arid Dry Valleys.",
+    "highlights": [
+      "Fed by an ancient hypersaline subglacial brine trapped underground for 1.5+ million years",
+      "Iron-rich nanospheres oxidize instantly on contact with air, turning the outflow blood-red",
+      "Harbors extremophile microbes thriving without sunlight or oxygen—an astrobiology analog for Europa"
+    ],
+    "visitorProtocol": "Antarctic Specially Managed Area (ASMA No. 2); zero-trace biosecurity rules prevent contamination of ancient subglacial ecosystems.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Blood_Falls_by_Peter_Rejcek.jpg/1280px-Blood_Falls_by_Peter_Rejcek.jpg",
+    "imageCaption": "Blood Falls — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": -4,
+      "julAvgC": -29,
+      "avgWindKmh": 27
+    }
+  },
+  {
+    "id": "paradise-harbor",
+    "name": "Paradise Harbor",
+    "category": "Ice Formation",
+    "region": "Gerlache Strait, Antarctic Peninsula",
+    "lat": -64.85,
+    "lng": -62.867,
+    "elevationOrDepthLabel": "Sea-Level Glacier Amphitheater",
+    "bestMonths": "December – March",
+    "accessibility": "Expedition Cruise & Zodiac Excursion",
+    "summary": "A serene amphitheater of calving tidewater glaciers, cerulean icebergs, and gentoo penguin colonies sheltered from open ocean swells.",
+    "highlights": [
+      "Continental mainland landings possible at Neko Harbour and Skontorp Cove",
+      "Houses Chile's González Videla base and Argentina's seasonal Almirante Brown Station",
+      "World-class Zodiac cruising through sculptural sapphire brash ice"
+    ],
+    "visitorProtocol": "IAATO limits onshore landing groups to 100 passengers at a time with mandatory boot decontamination.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Bah%C3%ADa_Para%C3%ADso_4.jpg/1280px-Bah%C3%ADa_Para%C3%ADso_4.jpg",
+    "imageCaption": "Bahía Paraíso 4 — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": 2,
+      "julAvgC": -9,
+      "avgWindKmh": 20
+    }
+  },
+  {
+    "id": "scotts-terra-nova-hut",
+    "name": "Scott's Terra Nova Hut",
+    "category": "Historic Heritage",
+    "region": "Cape Evans, Ross Island",
+    "lat": -77.6361,
+    "lng": 166.4175,
+    "elevationOrDepthLabel": "Historic Monument No. 16 | Sea Level",
+    "bestMonths": "January – February",
+    "accessibility": "Ross Sea Expedition / Heritage Permit",
+    "summary": "The remarkably preserved 1911 timber expedition headquarters of Captain Robert Falcon Scott, frozen virtually unchanged for over a century.",
+    "highlights": [
+      "Interior still holds original expedition canned provisions, woolens, darkroom chemicals, and bunks",
+      "Conserved by the Antarctic Heritage Trust inside an active Antarctic Specially Protected Area",
+      "Overlooks McMurdo Sound toward the distant Transantarctic Mountains"
+    ],
+    "visitorProtocol": "Entry limited to small supervised groups of 8 visitors via Ross Sea vessels or Antarctic Heritage Trust staff; nothing may be touched or moved.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Cape_Evans_Scott%27s_Hut.jpg/1280px-Cape_Evans_Scott%27s_Hut.jpg",
+    "imageCaption": "Scott's Hut — Wikimedia Commons",
+    "climatologyBaseline": {
+      "janAvgC": -4,
+      "julAvgC": -27,
+      "avgWindKmh": 26
+    }
+  }
+]

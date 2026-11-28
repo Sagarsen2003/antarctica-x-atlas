@@ -1,0 +1,314 @@
+{
+  "vessels": [
+    {
+      "id": "shirase",
+      "name": "JS Shirase (AGB-5003)",
+      "designation": "Heavy Antarctic Research Icebreaker",
+      "operator": "Japan Maritime Self-Defense Force / NIPR",
+      "role": "Heavy fast-ice breakthrough & annual Showa Station resupply",
+      "specs": [
+        {
+          "label": "Ice Class",
+          "value": "Continuous 1.5 m @ 3 kt"
+        },
+        {
+          "label": "Displacement",
+          "value": "12,650 tons (Standard)"
+        },
+        {
+          "label": "Propulsion",
+          "value": "30,000 hp Diesel-Electric"
+        },
+        {
+          "label": "Aviation",
+          "value": "2× CH-101 Heavy Helicopters"
+        }
+      ],
+      "description": "Engineered with a water-spray snow-melting bow and reinforced spoon hull to ram through multi-year pressure ridges up to 5 meters thick in Lützow-Holm Bay.",
+      "capabilityHighlight": "Pumps over 1,000 tons of Arctic-grade fuel directly across sea ice via floating pipelines.",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Shirase_01.JPG/1280px-Shirase_01.JPG",
+      "imageCaption": "Japanese icebreaker Shirase (AGB-5003) — Wikimedia Commons"
+    },
+    {
+      "id": "attenborough",
+      "name": "RRS Sir David Attenborough",
+      "designation": "Polar Class 4 Research Vessel",
+      "operator": "British Antarctic Survey (UKRI-NERC)",
+      "role": "Multidisciplinary oceanography, moonpool ROV & Halley/Rothera supply",
+      "specs": [
+        {
+          "label": "Ice Class",
+          "value": "Polar Class 4 (PC4)"
+        },
+        {
+          "label": "Length",
+          "value": "129 m · Endurance 60 days"
+        },
+        {
+          "label": "Science Deck",
+          "value": "4×4 m Internal Moonpool"
+        },
+        {
+          "label": "Acoustic Signature",
+          "value": "Silent-R Quiet Hull"
+        }
+      ],
+      "description": "Features an internal moonpool shaft allowing scientists to deploy autonomous submersibles like Boaty McBoatface safely through heavy pack ice.",
+      "capabilityHighlight": "Silent hull propulsion prevents acoustic interference when mapping krill swarms and seafloor canyons.",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/RRS_Sir_David_Attenborough_at_Liverpool_Cruise_Terminal_4.jpg/1280px-RRS_Sir_David_Attenborough_at_Liverpool_Cruise_Terminal_4.jpg",
+      "imageCaption": "RRS Sir David Attenborough — Wikimedia Commons"
+    },
+    {
+      "id": "polar-expedition",
+      "name": "PC2 / PC6 Expedition Ships",
+      "designation": "Next-Gen Hybrid Polar Tourism Vessels",
+      "operator": "IAATO Polar Expedition Fleet (e.g. Le Commandant Charcot, Ultramarine)",
+      "role": "Low-emission passenger science, Zodiac excursions & helicopter reconnaissance",
+      "specs": [
+        {
+          "label": "Ice Class",
+          "value": "PC2 (LNG Hybrid) to PC6"
+        },
+        {
+          "label": "Stabilizers",
+          "value": "Active Zero-Speed Fin Arrays"
+        },
+        {
+          "label": "Shore Craft",
+          "value": "12–18× Mark V Zodiacs"
+        },
+        {
+          "label": "Biosecurity",
+          "value": "Mandatory Vacuum & Virkon Wash"
+        }
+      ],
+      "description": "Modern expedition liners combine LNG-battery hybrid propulsion, X-Bow wave-piercing hulls for the Drake Passage, and onboard citizen-science labs.",
+      "capabilityHighlight": "Strict IAATO 500-passenger limit caps landing ships so no more than 100 guests step ashore simultaneously.",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Tourists_and_naturalist_in_Zodiac_114_01.jpg/1280px-Tourists_and_naturalist_in_Zodiac_114_01.jpg",
+      "imageCaption": "Zodiac Milpro — Wikimedia Commons"
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "hagglunds",
+      "name": "BAE Hägglunds BvS 10 / Bv206",
+      "designation": "Articulated All-Terrain Tracked Carrier",
+      "operator": "BAS / AAD / USAP / European Polar Programs",
+      "role": "Crevasse-field reconnaissance, tactical troop & science transport",
+      "specs": [
+        {
+          "label": "Ground Pressure",
+          "value": "11.5 kPa (Lower than a footprint)"
+        },
+        {
+          "label": "Buoyancy",
+          "value": "Fully Amphibious in Open Leads"
+        },
+        {
+          "label": "Cold Rating",
+          "value": "-46 °C Operational Cold-Start"
+        },
+        {
+          "label": "Steer System",
+          "value": "Dual-Cab Hydraulic Articulation"
+        }
+      ],
+      "description": "Rubber-tracked articulated twin-cab workhorse whose ultra-low ground pressure lets it cross fragile snow bridges and float if sea ice fractures.",
+      "capabilityHighlight": "Front cab carries radar crevasse-detection booms ahead of overland convoys.",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/US_5055th_Range_Squadron_M973_SUSV.jpg/1280px-US_5055th_Range_Squadron_M973_SUSV.jpg",
+      "imageCaption": "Bandvagn 206 — Wikimedia Commons"
+    },
+    {
+      "id": "pistenbully",
+      "name": "Kässbohrer PistenBully 300 Polar",
+      "designation": "Heavy Traverse & Skiway Groomer",
+      "operator": "AWI / IPEV / NIPR / USAP South Pole Traverse",
+      "role": "1,400 km interior ice-sheet cargo sled convoys & runway maintenance",
+      "specs": [
+        {
+          "label": "Haul Capacity",
+          "value": "Up to 45 tons on UHMWPE Sleds"
+        },
+        {
+          "label": "Track Width",
+          "value": "1,650 mm High-Flotation Cleats"
+        },
+        {
+          "label": "Fuel Spec",
+          "value": "AN-8 / Jet-A1 Cold-Weather Additive"
+        },
+        {
+          "label": "Navigation",
+          "value": "Ground-Penetrating Crevasse Radar"
+        }
+      ],
+      "description": "Forms the backbone of the 40-day overland 'polar trains' hauling living modules, fuel bladders, and ice-core drill rigs across 3,800 m domes.",
+      "capabilityHighlight": "Towing heavy freight overland cuts South Pole aviation carbon emissions by over 60% per ton.",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/05_PB_600_W.jpg/1280px-05_PB_600_W.jpg",
+      "imageCaption": "05 PB 600 W — Wikimedia Commons"
+    },
+    {
+      "id": "lc130",
+      "name": "Lockheed LC-130H 'Skibird'",
+      "designation": "Ski-Equipped Heavy Tactical Airlifter",
+      "operator": "109th Airlift Wing (New York Air National Guard / NSF)",
+      "role": "Inter-base heavy cargo & South Pole Plateau snow-skiway airlift",
+      "specs": [
+        {
+          "label": "Landing Gear",
+          "value": "Retractable Teflon-Coated Skis"
+        },
+        {
+          "label": "Takeoff Assist",
+          "value": "8-Blade NP2000 + JATO Option"
+        },
+        {
+          "label": "Payload",
+          "value": "Up to 19 tons / 92 Passengers"
+        },
+        {
+          "label": "Range",
+          "value": "3,800 km (McMurdo ↔ South Pole)"
+        }
+      ],
+      "description": "The largest ski-equipped aircraft on Earth, built to land directly on compacted high-altitude polar snow at -50 °C where wheels would sink.",
+      "capabilityHighlight": "Leaves engines running during 'hot refuel' South Pole turnarounds so hydraulic seals don't freeze solid.",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Lockheed_LC-130H_Hercules_%28L-382%29%2C_USA_-_Air_Force_AN0633004.jpg",
+      "imageCaption": "Lockheed LC-130 — Wikimedia Commons"
+    }
+  ],
+  "gearPhotoItems": [
+    {
+      "id": "gear-ecw",
+      "title": "3-Layer ECW Survival Parkas ('Big Red')",
+      "category": "Polar Survival Clothing",
+      "rating": "Up to -70 °C Windchill",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Antarctica-_McMurdo_Sea_Ice_School_2010-09-29.jpg/1280px-Antarctica-_McMurdo_Sea_Ice_School_2010-09-29.jpg",
+      "imageCaption": "USAP Researchers in Standard-Issue Red ECW Parkas at McMurdo Sea Ice School — Wikimedia Commons",
+      "summary": "Expedition teams dress in a strict moisture-wicking merino base, 850-fill hydrophobic down loft midlayer, and fur-ruffed Gore-Tex Pro outer shell—cotton is strictly banned.",
+      "specs": [
+        "260g Merino Base",
+        "850FP Loft Midlayer",
+        "ePTFE Windproof Shell"
+      ]
+    },
+    {
+      "id": "gear-boots-goggles",
+      "title": "Vapor-Barrier Bunny Boots & UV400 Optics",
+      "category": "Footwear & Snowblindness Defense",
+      "rating": "-60 °C Ground Contact",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/White_Bata_Bunny_Boots.jpg",
+      "imageCaption": "White Bata Bunny Boots — Wikimedia Commons",
+      "summary": "Sealed rubber double-wall vapor-barrier boots trap dead air and prevent sweat from freezing socks, while amber polarized double-lens goggles defeat 85% ice-albedo glare.",
+      "specs": [
+        "Sealed Rubber Air Chamber",
+        "Thermal Insoles",
+        "UV400 Anti-Fog Goggles"
+      ]
+    },
+    {
+      "id": "gear-tent-camp",
+      "title": "Polar Pyramid Field Tent Camps",
+      "category": "Deep-Field Shelter",
+      "rating": "150 km/h Katabatic Rated",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Byrd_Field_Camp_-a.jpg/1280px-Byrd_Field_Camp_-a.jpg",
+      "imageCaption": "Byrd Field Camp -a — Wikimedia Commons",
+      "summary": "Double-walled pyramid Scott tents and insulated Arctic Oven domes anchor deep-field geological camps with wide snow-valance skirts buried under packed snow blocks.",
+      "specs": [
+        "4-Pole Internal Frame",
+        "Snow-Weighted Perimeter Skirt",
+        "Sub-Zero Stove Vent"
+      ]
+    },
+    {
+      "id": "gear-satcom",
+      "title": "LEO Polar Satellite Comms & Telemetry",
+      "category": "Beyond-75°S Communications",
+      "rating": "Global Polar Orbit Coverage",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Iridium_Satellite_Phone.jpg/1280px-Iridium_Satellite_Phone.jpg",
+      "imageCaption": "Iridium Satellite Phone (LEO Polar Comms Terminal) — Wikimedia Commons",
+      "summary": "Geostationary satellites drop below the horizon south of 75°S, requiring cross-linked Iridium Certus LEO handsets, polar-orbit Starlink dishes, and heated Li-titanate battery packs.",
+      "specs": [
+        "Iridium LEO Mesh",
+        "Polar Starlink Uplinks",
+        "Heated LTO Batteries"
+      ]
+    }
+  ],
+  "gearLayers": [
+    {
+      "layer": "Layer 01",
+      "code": "BASE // MOISTURE WICKING",
+      "title": "260g Merino Wool & Hydrophobic Synthetic Grid",
+      "materials": "100% Expedition-Weight Merino + Polypropylene Thermal Mesh",
+      "tempRating": "Next-to-Skin Thermoregulation",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Knitting_half_brioche_stitch_in_merino_yarn%2C_Tuntorp%2C_Brastad.jpg/1280px-Knitting_half_brioche_stitch_in_merino_yarn%2C_Tuntorp%2C_Brastad.jpg",
+      "imageCaption": "Merino Wool Thermal Knit Structure — Wikimedia Commons",
+      "purpose": "Pulls sweat off the skin instantly. In polar environments, trapped moisture turns to ice within minutes of stopping movement—cotton is strictly banned."
+    },
+    {
+      "layer": "Layer 02",
+      "code": "MID // LOFT & THERMAL TRAPPING",
+      "title": "High-Loft Polartec Fleece + 850-Fill Hydrophobic Down",
+      "materials": "850FP Goose Down / PrimaLoft Gold Active Synthetic",
+      "tempRating": "-20 °C to -45 °C Active Insulation",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/The_North_Face_Mountain_Light_Triclimate_Down_Jacket.jpg/960px-The_North_Face_Mountain_Light_Triclimate_Down_Jacket.jpg",
+      "imageCaption": "Triclimate Insulated Down Midlayer & Technical Mountain Shell — Wikimedia Commons",
+      "purpose": "Creates dead-air thermal chambers around the core. Synthetic midlayers preserve 95% warmth even when damp from blizzard spindrift."
+    },
+    {
+      "layer": "Layer 03",
+      "code": "SHELL // KATABATIC WIND BARRIER",
+      "title": "3-Layer Gore-Tex Pro Parka ('Big Red') & Insulated Bibs",
+      "materials": "Ripstop ePTFE Membrane + Coyote/Synthetic Fur Ruff",
+      "tempRating": "Up to -70 °C Windchill Defense",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Miller_Range%2C_Antarctica_-_Field_Selfie.jpg/1280px-Miller_Range%2C_Antarctica_-_Field_Selfie.jpg",
+      "imageCaption": "Antarctic Field Team in Fur-Ruffed Red Polar Parkas & Storm Goggles (Miller Range) — Wikimedia Commons",
+      "purpose": "Seals out 150 km/h katabatic winds and wet sleet. Fur-trimmed snorkel hood creates a calm micro-climate vortex protecting exposed cheeks from frostnip."
+    },
+    {
+      "layer": "Extremities",
+      "code": "BOOT + OPTICS // BUNNY BOOTS & UV400",
+      "title": "Vapor-Barrier Insulated Boots & Polarized Glare Goggles",
+      "materials": "Baffin Polar / Mickey Mouse Vapor Boots + Double-Lens Amber Shield",
+      "tempRating": "-60 °C Ground Contact Protection",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Bunny_boots_in_Point_Lay%2C_Alaska%2C_Dec_2011.jpg",
+      "imageCaption": "Acton Polar Vapor-Barrier Bunny Boots with Altitude Pressure Valve — Wikimedia Commons",
+      "purpose": "Sealed rubber vapor-barrier layers isolate feet from snow conduction, while UV400 amber lenses stop snow blindness from 85% ice albedo reflection."
+    }
+  ],
+  "commsComparison": [
+    {
+      "system": "Satellite Connectivity",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/ARL-USAP-Antarctica-McMurdo-RadarsatUnderTheMoonAtDawn-Closeup.JPG/1280px-ARL-USAP-Antarctica-McMurdo-RadarsatUnderTheMoonAtDawn-Closeup.JPG",
+      "imageCaption": "McMurdo Radarsat Polar Satellite Radome Under the Moon at Dawn (USAP) — Wikimedia Commons",
+      "civilianLimit": "Geostationary dishes lose horizon lock south of 75°S.",
+      "polarStandard": "Iridium Certus LEO + Polar-Orbiting Starlink & KSAT",
+      "failureMode": "Signal fade behind steep Transantarctic ridge walls."
+    },
+    {
+      "system": "Batteries & Power",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Windgenerator_antarktis_hg.jpg/1280px-Windgenerator_antarktis_hg.jpg",
+      "imageCaption": "Antarctic Polar Wind Generator & Sub-Zero Power Microgrid — Wikimedia Commons",
+      "civilianLimit": "Smartphone Li-ion cells lose 60–90% charge within 10 min at -25 °C.",
+      "polarStandard": "LTO Lithium-Titanate / Insulated Chest-Warmth Packs",
+      "failureMode": "Instantaneous voltage sag triggers forced shutdown."
+    },
+    {
+      "system": "Displays & Sensors",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Weather_observations_in_Antarctica.jpg/1280px-Weather_observations_in_Antarctica.jpg",
+      "imageCaption": "Cold-Weather Meteorological Sensors & Field Observations in Antarctica — Wikimedia Commons",
+      "civilianLimit": "LCD liquid crystals freeze sluggishly below -20 °C; plastic snaps.",
+      "polarStandard": "OLED / Heated Ruggedized Mil-Spec Tablets + Brass Leads",
+      "failureMode": "Touchscreens fail with thick mittens; brittle PVC cables shatter."
+    },
+    {
+      "system": "Navigation & Heading",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Compass_on_top_of_snow_flower%2C_Australasian_Antarctic_Expedition%2C_1911-1914_%288381672197%29.jpg",
+      "imageCaption": "Expedition Compass on Antarctic Snow Crystals (Australasian Antarctic Expedition) — Wikimedia Commons",
+      "civilianLimit": "Magnetic compasses point wildly near South Magnetic Pole.",
+      "polarStandard": "Multi-Constellation GNSS + True-North Gyro / Sun Compasses",
+      "failureMode": "Whiteout conditions erase horizon depth perception completely."
+    }
+  ]
+}
