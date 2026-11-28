@@ -1,10 +1,10 @@
 "use client";
 
 import React, { useSyncExternalStore } from "react";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import {
   Clock,
-  Compass,
   Flag,
   Globe2,
   Radio,
@@ -13,6 +13,7 @@ import {
   Users,
   Building2,
 } from "lucide-react";
+import logoImg from "../../public/logo.png";
 import {
   getPolarSeasonInfo,
   type DatasetTelemetrySummary,
@@ -93,8 +94,16 @@ export function TelemetryHud({
           onClick={() => onJumpSection("hero-globe")}
           className="group flex min-w-0 items-center gap-1.5 text-left focus:outline-none sm:gap-3"
         >
-          <div className="liquid-pill relative flex h-7 w-7 shrink-0 items-center justify-center rounded-xl sm:h-9 sm:w-9">
-            <Compass className="h-3.5 w-3.5 text-[#38BDF8] transition-transform duration-500 group-hover:rotate-45 sm:h-5 sm:w-5" />
+          <div className="liquid-pill relative flex h-8 w-8 shrink-0 items-center justify-center rounded-xl p-0.5 sm:h-10 sm:w-10">
+            <Image
+              src={logoImg}
+              alt="ANTARCTICA X ATLAS logo"
+              width={40}
+              height={40}
+              unoptimized
+              priority
+              className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-105"
+            />
             <span className="absolute -right-1 -top-1 flex h-2 w-2 sm:h-2.5 sm:w-2.5">
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400 sm:h-2.5 sm:w-2.5" />
