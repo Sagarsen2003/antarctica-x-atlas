@@ -1,10 +1,12 @@
 <div align="center">
 
+<img src="./public/logo.png" alt="ANTARCTICA X ATLAS Logo" width="88" />
+
 # ANTARCTICA X ATLAS
 
 **Interactive 3D Polar Globe, International Antarctic Research Stations Explorer, Austral Season Planner & Expedition Logistics**
 
-Built with a **Polar Telemetry Liquid Glass UI**, dynamic **WebGL Aurora Borealis** background, **Dark / Light Mode** shader transition, real-time **Open-Meteo** Antarctic weather feeds, and buttery **Lenis** smooth scrolling.
+Built with a **Polar Telemetry Liquid Glass UI**, dynamic **WebGL Aurora** background, **Dark / Light Mode** shader transition, real-time **Open-Meteo** Antarctic weather feeds, and buttery **Lenis** smooth scrolling.
 
 ### [Live Demo — Launch ANTARCTICA X ATLAS](https://sagarsen2003.github.io/antarctica-x-atlas/)
 
@@ -24,10 +26,10 @@ Developed by **[Sagar Sengupta](https://github.com/Sagarsen2003)**
 ## Live Working Demo
 
 > **Live Website:** https://sagarsen2003.github.io/antarctica-x-atlas/  
-> Interactive walkthrough showcasing the 3D Polar Globe (`lat: -82°S`), 2D South Polar Stereographic Map toggle, Slide-Over Expedition Dossier with live Open-Meteo telemetry, Dark Polar Night ↔ Light Glacial Daylight Liquid Glass theme switch, Research Stations Explorer, Season Timeline, and Extreme Cold-Weather (ECW) Layering System.
+> Live interactive walkthrough captured from the current production deployment — showcasing the custom borderless compass-mountain emblem, 3D Polar Globe (`lat: -82°S`), 2D South Polar Stereographic Map toggle, Bharati Station Expedition Dossier with live Open-Meteo telemetry, Dark Polar Night ↔ Light Glacial Daylight Liquid Glass theme switch, Research Stations Explorer, Austral Season Visual Planner, and Extreme Cold-Weather (ECW) Layering System.
 
 <div align="center">
-  <img src="./docs/demo/antarctica-x-atlas-demo.gif" alt="Antarctica X Atlas — Interactive Walkthrough Demo" width="100%" />
+  <img src="./docs/demo/antarctica-x-atlas-demo.gif" alt="Antarctica X Atlas — Current Live Interactive Walkthrough Demo" width="100%" />
 </div>
 
 ---
@@ -52,23 +54,35 @@ Developed by **[Sagar Sengupta](https://github.com/Sagarsen2003)**
   </tr>
 </table>
 
-### 4. Austral Season Timeline (Nov–Mar), Extreme Cold-Weather (ECW) Gear & Mobile Responsive Design
+### 4. Iconic Polar Landmarks & Austral Season Visual Planner (Nov–Mar)
+<table>
+  <tr>
+    <td width="50%">
+      <img src="./docs/screenshots/05-season-landmarks.png" alt="Iconic Polar Landmarks and Passages" />
+    </td>
+    <td width="50%">
+      <img src="./docs/screenshots/06-season-timeline.png" alt="Best Time to Visit Visual Planner (Nov–Mar)" />
+    </td>
+  </tr>
+</table>
+
+### 5. Extreme Cold-Weather (ECW) Layering System & Mobile Responsive Design
 <table>
   <tr>
     <td width="55%">
-      <img src="./docs/screenshots/05-season-landmarks.png" alt="Iconic Landmarks and Best Time to Visit Visual Planner" />
+      <img src="./docs/screenshots/07-ecw-logistics.png" alt="Extreme Cold-Weather Layering System and Polar Logistics" />
     </td>
     <td width="45%">
-      <img src="./docs/screenshots/06-ecw-logistics.png" alt="Extreme Cold-Weather Layering System and Polar Logistics" />
+      <img src="./docs/screenshots/08-mobile-responsive.png" alt="Mobile Responsive Layout on iPhone 15 Pro (393x852)" />
     </td>
   </tr>
 </table>
 
 <details>
-<summary><strong>View Smartphone Responsive Capture (iPhone 15 Pro — 393×852)</strong></summary>
+<summary><strong>View Full-Width Smartphone Responsive Capture (iPhone 15 Pro — 393×852)</strong></summary>
 <br />
 <div align="center">
-  <img src="./docs/screenshots/07-mobile-responsive.png" alt="Mobile Responsive Layout on iPhone 15 Pro" width="360" />
+  <img src="./docs/screenshots/08-mobile-responsive.png" alt="Mobile Responsive Layout on iPhone 15 Pro" width="360" />
 </div>
 </details>
 
@@ -100,12 +114,19 @@ Developed by **[Sagar Sengupta](https://github.com/Sagarsen2003)**
 
 ```text
 antarctica-atlas/
+├── .github/workflows/
+│   └── deploy.yml                        # GitHub Pages static export CI/CD workflow
 ├── docs/
 │   ├── demo/
 │   │   └── antarctica-x-atlas-demo.gif   # Live animated walkthrough demo
-│   └── screenshots/                      # Dark, Light, Dossier, Season, ECW & Mobile captures
+│   └── screenshots/                      # Dark, Light, Dossier, Landmarks, Season, ECW & Mobile captures
+├── public/
+│   └── logo.png                          # Borderless cyan/navy mountain-compass emblem
 ├── src/
 │   ├── app/
+│   │   ├── apple-icon.png                # iOS / macOS touch icon
+│   │   ├── favicon.ico                   # Multi-size browser favicon
+│   │   ├── icon.png                      # App & browser tab icon
 │   │   ├── globals.css                   # Polar Liquid Glass Dark/Light CSS & sliders
 │   │   ├── layout.tsx                    # Fonts (Plus Jakarta Sans + JetBrains Mono) & metadata
 │   │   └── page.tsx                      # Entry server component loading curated datasets
@@ -129,9 +150,11 @@ antarctica-atlas/
 │   │   ├── seasons.json                  # November–March Austral Summer dataset
 │   │   └── logistics.json                # Vessels, vehicles, ECW layers & satcom comparison
 │   ├── lib/
+│   │   ├── polarGlobeMap.ts              # South Polar Stereographic geometry & canvas textures
 │   │   ├── polarUtils.ts                 # Coordinates formatting, season telemetry & weather utils
 │   │   ├── themeStore.ts                 # Hydration-safe Dark/Light theme external store
-│   │   └── useSmoothScroll.ts            # Tuned Lenis smooth scroll hook
+│   │   ├── useSmoothScroll.ts            # Tuned Lenis smooth scroll hook
+│   │   └── weatherService.ts             # Open-Meteo meteorology client & cache
 │   └── types/
 │       └── antarctica.ts                 # TypeScript interfaces across stations, gear & weather
 └── package.json
