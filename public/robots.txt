@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sagarsen2003.github.io/antarctica-x-atlas/sitemap.xml
