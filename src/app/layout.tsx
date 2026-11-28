@@ -40,6 +40,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: SITE_URL,
   },
+  verification: {
+    google: "M9568Q_irqaByhw9EhIf06S3ZhXMhtU2l9Aau2XEfJ8",
+  },
   robots: {
     index: true,
     follow: true,
